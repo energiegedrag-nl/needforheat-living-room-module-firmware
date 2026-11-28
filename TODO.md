@@ -8,7 +8,6 @@ Items that touch several repositories are written out in full in one *lead* repo
 
 - [ ] <a id="hwtest"></a>**Hardware test of v3.4.0 on the living room module.** Erase and flash over USB (new partition table), install the new APK, scan the `NFH:` QR code, choose test or production server, and check: provisioning steps on screen, activation, uploads, the overview screen after the first measurement, the presence menu (no ghosting when scrolling), a readable screen after power-off, and the buffer (unplug network for hours). Then mark generic #16 ready, tag v3.4.0 and point living room #8 to that tag. Also affects: needforheat-generic-firmware, needforheat-gearup-app.
 - [ ] → Release workflow without the Windesheim signing key — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#unsigned)
-- [ ] → Recover cleanly when activation fails — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#actfail)
 
 ## Soon: robustness and correctness
 
@@ -18,7 +17,7 @@ Items that touch several repositories are written out in full in one *lead* repo
 - [ ] → Upgrade to ESP-IDF 5.5 (WPA3, Wi-Fi 6) — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#idf)
 - [ ] → Let generic and device-specific code share buttons — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#buttons)
 - [ ] → Provisioning after a Wi-Fi reset fails if a measurement interrupts it — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#provint)
-- [ ] → Show device status on the e-ink screen — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#einkstatus)
+- [ ] → More on the e-ink overview — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#einkstatus)
 - [ ] → Stable Bluetooth presence detection — see [needforheat-presence-detector-firmware](https://github.com/energiegedrag-nl/needforheat-presence-detector-firmware/blob/main/TODO.md#btstab)
 - [ ] → Use the ESP-IDF certificate bundle — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#crtbundle)
 
@@ -30,7 +29,3 @@ Items that touch several repositories are written out in full in one *lead* repo
 - [ ] → CONTRIBUTING.md with the branching workflow — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#contrib)
 - [ ] → Register phones for presence detection — see [needforheat-server-api](https://github.com/energiegedrag-nl/needforheat-server-api/blob/main/TODO.md#bt)
 - [ ] → Fix links and errors in device manuals — see [needforheat-manuals](https://github.com/energiegedrag-nl/needforheat-manuals/blob/prd/TODO.md#manlinks)
-
-## Recently done
-
-- [x] Persistent buffer partition and server choice, built against generic v3.4.0-rc (#7)

@@ -67,12 +67,15 @@ For the [SCD41 sensor](https://sensirion.com/products/catalog/SCD41/):
 - [Seeed Grove SCD41 module](https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD41-p-5025.html) mounted inside a an [M5Stack Proto HAT](https://docs.m5stack.com/en/hat/hat-proto), 
 - [M5Stack CO2L unit (SCD41)](https://docs.m5stack.com/en/unit/co2l)
 
-
 ## Features
 
 Ready:
 * Measure and upload properties according to the to the [table above](#general-info).
 * support the [M5Stack CO2L unit (SCD41)](https://docs.m5stack.com/en/unit/co2l) or the [Seeed Grove SCD41 module](https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD41-p-5025.html), connected via the [CoreInk-HY2.0 4P Port](https://docs.m5stack.com/en/core/coreink).
+* Built on [generic firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware#features) v3.4 (release candidates): provisioning with QR code v2 and a choice of test or production server, the provisioning steps and an overview of CO2, temperature, humidity, Wi-Fi, battery and the last upload on the e-ink screen, a menu on the dial (Status, Batterij, Nu meten, Info, Wifi opnieuw, Herstarten), an "Info? Scan!" QR code of the campaign's information page, and measuring at once after a start.
+* Persistent buffer partition `nfhbuf` (128 KiB, about 3 days of measurements), so measurements survive power loss and periods without Wi-Fi.
+
+To-do: see [TODO.md](TODO.md).
 
 ## Status
 Project is: _in progress_

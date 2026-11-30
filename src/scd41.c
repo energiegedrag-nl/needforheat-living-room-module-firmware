@@ -26,6 +26,12 @@ void co2_init(uint8_t address)
 {
 	i2c_hal_init_port_1();
 
+	// A sensor left in periodic mode (an interrupted outdoor calibration, or other firmware) ignores the single-shot
+	// command, keeps measuring every 5 s (about 15 mA, more than the rest of the module when it is off) and refuses the
+	// ASC and temperature offset settings below; read_measurement then still returns its periodic values, so nothing
+	// looks wrong. Stop it first: harmless in idle mode (500 ms).
+	co2_stop_periodic(address);
+
 	if (co2_disable_asc(address))
 		ESP_LOGD("CO2_INIT", "ASC enabled");
 	else

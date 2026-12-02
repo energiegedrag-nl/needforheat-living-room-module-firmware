@@ -27,7 +27,7 @@ For example after a new router or a new Wi-Fi password:
 2. The module restarts and shows the QR code with **Scan met app**.
 3. Scan that QR code in the NeedForHeat app and follow the app.
 
-Earlier measurements are kept.
+Earlier measurements are kept. If the dial does not respond, see question 12.
 
 ## 4. How do I make smartphones count?
 
@@ -50,7 +50,7 @@ How it works: now and then the module sends a [Bluetooth name request](https://g
 
 ## 6. The screen has light or dark marks
 
-That is caused by sunlight or bright light on the e-ink screen. Press the dial and choose **Scherm verversen**: the screen is then fully redrawn. If the screen does not respond at all, hold the dial pressed for 10 seconds: after two beeps the module restarts.
+That is caused by sunlight or bright light on the e-ink screen. Press the dial and choose **Scherm verversen**: the screen is then fully redrawn. If the screen does not respond at all, hold the dial pressed for 10 seconds: after two beeps the module restarts. If the module is not on power, see question 12 first.
 
 ## 7. The screen says *Batterij bijna leeg* or *laad nu op*
 
@@ -70,7 +70,7 @@ Only when the researcher asks for it, before pairing, and once:
 
 ## 10. What is in the menu?
 
-Press the dial on the side. Turn the dial up and down to choose, press to open:
+Press the dial on the side. Turn the dial up and down to choose, press to open (without power: see question 12 first):
 
 - **Smartphones**: register or remove phones (question 4).
 - **Status**: name and version of the module, the Wi-Fi network, when data was last sent, how many measurements are waiting, and the CO₂ calibration.
@@ -85,6 +85,22 @@ Press the dial on the side. Turn the dial up and down to choose, press to open:
 ## 11. Where can I find technical information?
 
 The source code is on GitHub: [needforheat-living-room-module-firmware](https://github.com/energiegedrag-nl/needforheat-living-room-module-firmware).
+
+## 12. The dial does not respond
+
+Usually the module is then running on its built-in battery: the USB cable is not connected, or the adapter is not in the socket. On the battery the module switches itself off completely between two measurements, to save power. The e-ink screen keeps showing the last measurements, also while the module is off. So the module looks switched on, but the dial and the button on top do nothing.
+
+**With power (the easiest):** connect the USB cable and the adapter again. The module then stays on and the dial works at once.
+
+**Without power:**
+
+1. Briefly press the power button on the side (not the dial).
+2. The module starts, measures and sends. While it is busy with that, about half a minute to a minute, the dial works.
+3. Then the module switches off by itself until the next measurement. If you run out of time, briefly press the power button again.
+
+Do not hold the power button: after 10 seconds a long beep sounds and the module stays off until you switch it on again.
+
+If the dial does not respond with power connected either, unplug the USB cable for a moment and plug it back in. If that does not help, please contact us.
 
 ## Other questions?
 

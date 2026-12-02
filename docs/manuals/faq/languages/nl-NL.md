@@ -27,7 +27,7 @@ Bijvoorbeeld bij een nieuwe router of een nieuw wifiwachtwoord:
 2. De module start opnieuw en toont de QR-code met **Scan met app**.
 3. Scan die QR-code in de NeedForHeat-app en volg de app.
 
-Uw eerdere metingen blijven bewaard.
+Uw eerdere metingen blijven bewaard. Reageert het wieltje niet, zie dan vraag 12.
 
 ## 4. Hoe laat ik smartphones meetellen?
 
@@ -50,7 +50,7 @@ Hoe dat werkt: de module stuurt af en toe een [Bluetooth-naamverzoek](https://gi
 
 ## 6. Het scherm heeft lichte of donkere vlekken
 
-Dat komt door zonlicht of fel licht op het e-inkscherm. Druk het wieltje in en kies **Scherm verversen**: het scherm wordt dan volledig opnieuw getekend. Reageert het scherm helemaal niet meer, houd het wieltje dan 10 seconden ingedrukt: na twee piepjes start de module opnieuw.
+Dat komt door zonlicht of fel licht op het e-inkscherm. Druk het wieltje in en kies **Scherm verversen**: het scherm wordt dan volledig opnieuw getekend. Reageert het scherm helemaal niet meer, houd het wieltje dan 10 seconden ingedrukt: na twee piepjes start de module opnieuw. Zit de module niet aan de voeding, zie dan eerst vraag 12.
 
 ## 7. Het scherm zegt *Batterij bijna leeg* of *laad nu op*
 
@@ -70,7 +70,7 @@ Alleen als de onderzoeker daarom vraagt, vóór het koppelen, en één keer:
 
 ## 10. Wat staat er in het menu?
 
-Druk het wieltje aan de zijkant in. Met het wieltje omhoog en omlaag kiest u, met indrukken opent u:
+Druk het wieltje aan de zijkant in. Met het wieltje omhoog en omlaag kiest u, met indrukken opent u (zonder voeding: zie eerst vraag 12):
 
 - **Smartphones**: telefoons aanmelden of verwijderen (vraag 4).
 - **Status**: naam en versie van de module, het wifinetwerk, wanneer er voor het laatst is verstuurd, hoeveel metingen nog wachten, en de CO₂-kalibratie.
@@ -85,6 +85,22 @@ Druk het wieltje aan de zijkant in. Met het wieltje omhoog en omlaag kiest u, me
 ## 11. Waar vind ik technische informatie?
 
 De broncode staat op GitHub: [needforheat-living-room-module-firmware](https://github.com/energiegedrag-nl/needforheat-living-room-module-firmware).
+
+## 12. Het wieltje reageert niet
+
+Meestal werkt de module dan op zijn ingebouwde batterij: de USB-kabel zit er niet in, of de adapter zit niet in het stopcontact. Op de batterij zet de module zichzelf tussen twee metingen helemaal uit, om stroom te sparen. Het e-inkscherm blijft gewoon de laatste metingen tonen, ook als de module uit staat. Het lijkt dus alsof de module aan staat, maar het wieltje en de knop bovenop doen dan niets.
+
+**Met voeding (het makkelijkst):** sluit de USB-kabel en de adapter weer aan. De module blijft dan aan en het wieltje werkt meteen.
+
+**Zonder voeding:**
+
+1. Druk kort op de aan/uit-knop aan de zijkant (niet het wieltje).
+2. De module start, meet en verstuurt. Zolang hij daarmee bezig is, ongeveer een halve minuut tot een minuut, werkt het wieltje.
+3. Daarna gaat de module vanzelf weer uit tot de volgende meting. Lukt het niet op tijd, druk dan nog een keer kort op de aan/uit-knop.
+
+Houd de aan/uit-knop niet lang ingedrukt: na 10 seconden klinkt een lange piep en gaat de module uit tot u hem weer aanzet.
+
+Reageert het wieltje ook met de voeding aangesloten niet, trek de USB-kabel er dan even uit en steek hem terug. Helpt dat niet, neem dan contact op.
 
 ## Andere vragen?
 

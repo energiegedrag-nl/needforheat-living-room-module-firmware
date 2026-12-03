@@ -22,6 +22,7 @@ Items that touch several repositories are written out in full in one *lead* repo
 ## Later: features and ideas
 
 - [ ] <a id="scd41"></a>**SCD41 improvements.** Detect automatically whether the SCD41 is on a CO2L unit or a Proto HAT; consider single-shot or always-on mode; save energy on battery by sleeping between measurements and switching Wi-Fi on only to upload (mains power remains the recommendation).
+- [ ] → Upload every few hours instead of every round (battery life 1.5×; with a BatteryBASE about 3–4 weeks), wear levelling of the persistent memory — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#batch)
 - [ ] → E-ink screen glitches — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#einkfix)
 - [ ] → Finish the rename from Twomes to NeedForHeat — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#rename)
 - [ ] → CONTRIBUTING.md with the branching workflow — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#contrib)

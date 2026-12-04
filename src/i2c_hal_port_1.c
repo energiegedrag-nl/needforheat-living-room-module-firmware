@@ -5,10 +5,10 @@
 
 // SCD41 on its own I²C bus (I2C_NUM_1), with the I²C master driver of ESP-IDF 5+ (the legacy driver/i2c.h is gone in
 // ESP-IDF 6, and both drivers cannot be mixed: the generic firmware uses the new one on I2C_NUM_0).
-#if defined CONFIG_TWOMES_SCD41_PROTO_HAT
+#if defined CONFIG_NFH_SCD41_PROTO_HAT
 #define SCD41_GPIO_SDA GPIO_NUM_25
 #define SCD41_GPIO_SCL GPIO_NUM_26
-#elif defined CONFIG_TWOMES_SCD41_CO2L
+#elif defined CONFIG_NFH_SCD41_CO2L
 #define SCD41_GPIO_SDA GPIO_NUM_32
 #define SCD41_GPIO_SCL GPIO_NUM_33
 #endif
@@ -92,7 +92,7 @@ int32_t i2c_hal_write_port_1(void *handle, uint8_t address, uint8_t reg, const u
 
 // The new driver always ends a write with a stop. That is what the SCD41 datasheet asks anyway: command, stop, wait
 // (the callers wait SCD41_WAIT_MS), then a separate read. sendStop is kept for the signature.
-esp_err_t twomes_i2c_write_port_1(uint8_t address, uint8_t *buffer, uint8_t len, bool sendStop) {
+esp_err_t nfh_i2c_write_port_1(uint8_t address, uint8_t *buffer, uint8_t len, bool sendStop) {
     (void)sendStop;
     if (len == 0)
     {
@@ -105,7 +105,7 @@ esp_err_t twomes_i2c_write_port_1(uint8_t address, uint8_t *buffer, uint8_t len,
     return i2c_master_transmit(dev, buffer, len, PORT_1_TIMEOUT_MS);
 }
 
-esp_err_t twomes_i2c_read_port_1(uint8_t address, uint8_t *buffer, uint8_t len) {
+esp_err_t nfh_i2c_read_port_1(uint8_t address, uint8_t *buffer, uint8_t len) {
     i2c_master_dev_handle_t dev = device(address);
     if (dev == NULL)
         return ESP_FAIL;

@@ -88,19 +88,18 @@ The source code is on GitHub: [needforheat-living-room-module-firmware](https://
 
 ## 12. The dial does not respond
 
-Usually the module is then running on its built-in battery: the USB cable is not connected, or the adapter is not in the socket. On the battery the module switches itself off completely between two measurements, to save power. The e-ink screen keeps showing the last measurements, also while the module is off. So the module looks switched on, but the dial and the button on top do nothing.
+Between two measurements the module sleeps, to save power. The e-ink screen keeps showing the last measurements, also while the module sleeps or is off. So the module looks awake, but **turning** the dial then does nothing.
 
-**With power (the easiest):** connect the USB cable and the adapter again. The module then stays on and the dial works at once.
+**Press the dial** (do not turn it). With the USB cable and the adapter connected, that wakes the module and opens the menu at once. Choose what you want; after 2 minutes without using the dial it returns to the measurements and goes back to sleep. **Nu meten** in the menu measures at once; the regular measurements carry on.
 
-**Without power:**
+**Pressing does not work?** Then the module is probably running on its built-in battery: the USB cable is not connected, or the adapter is not in the socket. On the battery the module switches itself off completely between two measurements, and the dial does not respond.
 
-1. Briefly press the power button on the side (not the dial).
-2. The module starts, measures and sends. While it is busy with that, about half a minute to a minute, the dial works.
-3. Then the module switches off by itself until the next measurement. If you run out of time, briefly press the power button again.
+- **With power (the easiest):** connect the USB cable and the adapter again and press the dial.
+- **Without power:** briefly press the power button on the side (not the dial). The module starts and measures. While it is busy and while you use the dial, the dial works; half a minute after you last used the dial, the module switches off until the next measurement.
 
 Do not hold the power button: after 10 seconds a long beep sounds and the module stays off until you switch it on again.
 
-If the dial does not respond with power connected either, unplug the USB cable for a moment and plug it back in. If that does not help, please contact us.
+If pressing the dial does not work with power connected either, unplug the USB cable for a moment and plug it back in. If that does not help, please contact us.
 
 ## Other questions?
 

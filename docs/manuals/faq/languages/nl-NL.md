@@ -88,19 +88,18 @@ De broncode staat op GitHub: [needforheat-living-room-module-firmware](https://g
 
 ## 12. Het wieltje reageert niet
 
-Meestal werkt de module dan op zijn ingebouwde batterij: de USB-kabel zit er niet in, of de adapter zit niet in het stopcontact. Op de batterij zet de module zichzelf tussen twee metingen helemaal uit, om stroom te sparen. Het e-inkscherm blijft gewoon de laatste metingen tonen, ook als de module uit staat. Het lijkt dus alsof de module aan staat, maar het wieltje en de knop bovenop doen dan niets.
+Tussen twee metingen slaapt de module, om stroom te sparen. Het e-inkscherm blijft gewoon de laatste metingen tonen, ook als de module slaapt of uit staat. Het lijkt dus alsof de module wakker is, maar **draaien** aan het wieltje doet dan niets.
 
-**Met voeding (het makkelijkst):** sluit de USB-kabel en de adapter weer aan. De module blijft dan aan en het wieltje werkt meteen.
+**Druk het wieltje in** (niet draaien). Met de USB-kabel en de adapter aangesloten wordt de module daar wakker van en opent het menu meteen. Kies wat u wilt; na 2 minuten zonder het wieltje te gebruiken gaat hij vanzelf terug naar de metingen en weer slapen. **Nu meten** in het menu meet direct; de gewone metingen gaan gewoon door.
 
-**Zonder voeding:**
+**Werkt indrukken niet?** Dan werkt de module waarschijnlijk op zijn ingebouwde batterij: de USB-kabel zit er niet in, of de adapter zit niet in het stopcontact. Op de batterij zet de module zichzelf tussen twee metingen helemaal uit en reageert het wieltje niet.
 
-1. Druk kort op de aan/uit-knop aan de zijkant (niet het wieltje).
-2. De module start, meet en verstuurt. Zolang hij daarmee bezig is, ongeveer een halve minuut tot een minuut, werkt het wieltje.
-3. Daarna gaat de module vanzelf weer uit tot de volgende meting. Lukt het niet op tijd, druk dan nog een keer kort op de aan/uit-knop.
+- **Met voeding (het makkelijkst):** sluit de USB-kabel en de adapter weer aan en druk het wieltje in.
+- **Zonder voeding:** druk kort op de aan/uit-knop aan de zijkant (niet het wieltje). De module start en meet. Zolang hij bezig is en zolang u het wieltje gebruikt, werkt het wieltje; een halve minuut nadat u het wieltje voor het laatst gebruikte, gaat de module weer uit tot de volgende meting.
 
 Houd de aan/uit-knop niet lang ingedrukt: na 10 seconden klinkt een lange piep en gaat de module uit tot u hem weer aanzet.
 
-Reageert het wieltje ook met de voeding aangesloten niet, trek de USB-kabel er dan even uit en steek hem terug. Helpt dat niet, neem dan contact op.
+Reageert het wieltje ook met de voeding aangesloten niet op indrukken, trek de USB-kabel er dan even uit en steek hem terug. Helpt dat niet, neem dan contact op.
 
 ## Andere vragen?
 

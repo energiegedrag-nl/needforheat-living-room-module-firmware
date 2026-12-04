@@ -24,9 +24,64 @@ Tags on branch `feat/upload-schedule` (PR #40), each a pre-release when publishe
 | v2.0.0-rc.16 | `feat/default-server` (#86) | one build for test and production, no server flags; in the test now |
 | v2.0.0-rc.17 | `feat/qr-power-state` (#88, first version) | superseded: the off footer did not fit |
 | v2.0.0-rc.18 | `feat/qr-power-state` (#88) | provisioning QR footer: **Scan met app · Aan** / **Uit · Zet aan** |
+| v2.0.0-rc.19 | `feat/qr-power-state` (#88, 13ca4b6) | switching on by hand opens the menu (no "Opgestart", no round); person tile always ("-" without a paired smartphone) |
 
-Next real-life test: rc.18 + app with the pairing fix (below) + the rewritten installation manual, starting the
+Next real-life test: rc.19 + app with the pairing fix (below) + the rewritten installation manual, starting the
 way a participant would: the device arrives switched off showing the QR code with "Uit · Zet aan".
+
+## What the firmware does (generic stack #82 → #83 → #86 → #88, as in rc.19)
+
+Behaviour a tester sees on the CoreInk, and the reason behind it; details in the commit messages of the generic
+firmware PRs.
+
+**Rounds and power**
+
+* On battery the module is **off between rounds**: the RTC alarm switches it on every 10 minutes (`*/10`). Right
+  after the power-off it lands in deep sleep with GPIO1 and GPIO12 held low, so a collapsing rail cannot brown it
+  out into a latched-on state (3 Dec: battery drained in 10 h).
+* On USB the power stays: the module sleeps instead and its timer wakes it a few seconds before the next round
+  (that wake is a scheduled round, not a start by hand).
+* Safety net on battery (#80): at every start the alarm for the next 10-minute boundary is set at once, a round
+  watchdog restarts a round that hangs, and the round's stage is kept in NVS (breadcrumbs) so the next start reports
+  where the previous one stopped. The alarm is read back before the power-off (retried once, else `AlarmNotSet`).
+* No power-off while the dial is in use: 30 s after the last turn or press, 2 minutes in the smartphones list;
+  the menu is closed and the overview drawn before switching off.
+
+**Starting the module**
+
+| Start | What happens |
+|---|---|
+| RTC alarm (battery) or timer wake (USB) | a scheduled round: measure; upload only at an upload moment |
+| power button on battery / wheel press on USB, paired module | **menu opens at once**, no round; closing it shows the last overview (kept in RTC memory and, since rc.19, in NVS); "Nu meten" measures |
+| right after pairing | "Gekoppeld" steps until the first measurement |
+| restart by the firmware (watchdog, crash, "Wifi opnieuw") | "Opgestart" and a round at once |
+| not paired | provisioning QR; footer **Scan met app · Aan**, or **Uit · Zet aan** while it is switched off |
+
+A USB flash or plugging USB into a switched-off module is a power-on too: since rc.19 a paired module then opens the
+menu instead of measuring at once; choose "Nu meten" for a measurement right away.
+
+**Uploads** (#82, #83)
+
+* On battery uploads follow the server's `upload_schedule` in local time (`0 */3`: 00, 03, 06 … h; per-device
+  offset 0 for now). On mains every round uploads; a start by hand, "Nu meten" and a new firmware version upload too.
+* After a failed upload: retry after 1, 2, 4, 8 … rounds, never past the next upload moment; a full buffer gives no
+  extra tries. Upload interval at most 24 h (whole hours dividing a day); pending limit "buffer half full".
+* While uploads fail: from 3/4 buffer keep every 2nd round, from 7/8 every 4th (thinned at write time); dropping the
+  oldest sector is the last resort.
+* At a new version the device reports `booted_fw` and its intervals (`measurement_interval__s`,
+  `upload_interval__s`, `upload_offset__s`), so the server knows them per device.
+* One build for test and production (#86): production is built in; the app can point a device to the test server
+  while provisioning.
+
+**Screen** (design B)
+
+* Header: date (no clock), Wi-Fi icon (connected, or the last upload not late), battery bars or USB.
+* Big CO₂ value; tiles temperature, humidity and **persons** (smartphones that answered the last Bluetooth scan;
+  "-" before a smartphone is paired; the count is kept in NVS and the overview is redrawn when it changes).
+* Footer: "verstuurd 12:00", with the weekday when not today ("verstuurd di 23:50"), or the number of measurements
+  not yet uploaded. Battery nearly empty: a full-screen "Batterij bijna leeg" (with one beep series 08–21 h when
+  switched on in the menu).
+* Menu: Status (incl. next upload moment), Batterij, Nu meten, Wifi opnieuw, Smartphones (with presence detection).
 
 ## Pull requests in flight (energiegedrag-nl)
 

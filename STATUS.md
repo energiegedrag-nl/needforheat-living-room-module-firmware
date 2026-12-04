@@ -26,8 +26,9 @@ Tags on branch `feat/upload-schedule` (PR #40), each a pre-release when publishe
 | v2.0.0-rc.18 | `feat/qr-power-state` (#88) | provisioning QR footer: **Scan met app · Aan** / **Uit · Zet aan** |
 | v2.0.0-rc.19 | `feat/qr-power-state` (#88, 13ca4b6) | switching on by hand opens the menu (no "Opgestart", no round); person tile always ("-" without a paired smartphone) |
 | v2.0.0-rc.20 | `feat/qr-power-state` (#88) | on USB turning the wheel up or down wakes the module (the press no longer does) |
+| v2.0.0-rc.21 | `feat/qr-power-state` (#88) | switching off (power button 10 s, 15-min pairing timeout) lands in deep sleep: the module no longer comes back by itself; the timeout shows "Uit" |
 
-Next real-life test: rc.20 + app with the pairing fix (below) + the rewritten installation manual, starting the
+Next real-life test: rc.21 + app with the pairing fix (below) + the rewritten installation manual, starting the
 way a participant would: the device arrives switched off showing the QR code with "Uit · Zet aan".
 
 ## What the firmware does (generic stack #82 → #83 → #86 → #88, as in rc.19)
@@ -48,6 +49,9 @@ firmware PRs.
 * Safety net on battery (#80): at every start the alarm for the next 10-minute boundary is set at once, a round
   watchdog restarts a round that hangs, and the round's stage is kept in NVS (breadcrumbs) so the next start reports
   where the previous one stopped. The alarm is read back before the power-off (retried once, else `AlarmNotSet`).
+* Switching off on purpose (power button held 10 s; no pairing within 15 minutes) cuts the power and lands in deep
+  sleep the same way; on USB it then sleeps until the power button. Until rc.21 it kept running and the UART's TX
+  line latched the power on again: the module came back with "Scan met app · Aan".
 * No power-off while the dial is in use: 30 s after the last turn or press, 2 minutes in the smartphones list;
   the menu is closed and the overview drawn before switching off.
 

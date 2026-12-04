@@ -25,8 +25,9 @@ Tags on branch `feat/upload-schedule` (PR #40), each a pre-release when publishe
 | v2.0.0-rc.17 | `feat/qr-power-state` (#88, first version) | superseded: the off footer did not fit |
 | v2.0.0-rc.18 | `feat/qr-power-state` (#88) | provisioning QR footer: **Scan met app · Aan** / **Uit · Zet aan** |
 | v2.0.0-rc.19 | `feat/qr-power-state` (#88, 13ca4b6) | switching on by hand opens the menu (no "Opgestart", no round); person tile always ("-" without a paired smartphone) |
+| v2.0.0-rc.20 | `feat/qr-power-state` (#88) | on USB turning the wheel up or down wakes the module (the press no longer does) |
 
-Next real-life test: rc.19 + app with the pairing fix (below) + the rewritten installation manual, starting the
+Next real-life test: rc.20 + app with the pairing fix (below) + the rewritten installation manual, starting the
 way a participant would: the device arrives switched off showing the QR code with "Uit · Zet aan".
 
 ## What the firmware does (generic stack #82 → #83 → #86 → #88, as in rc.19)
@@ -40,7 +41,10 @@ firmware PRs.
   after the power-off it lands in deep sleep with GPIO1 and GPIO12 held low, so a collapsing rail cannot brown it
   out into a latched-on state (3 Dec: battery drained in 10 h).
 * On USB the power stays: the module sleeps instead and its timer wakes it a few seconds before the next round
-  (that wake is a scheduled round, not a start by hand).
+  (that wake is a scheduled round, not a start by hand). Turning the wheel up or down wakes it too (ext0 GPIO37,
+  ext1 GPIO39); the press does not (the ESP32 has two such wake sources).
+* On battery nothing but the power button and the RTC alarm can switch the module on: the wheel is not wired to the
+  power-on circuit, so it does nothing while the module is off.
 * Safety net on battery (#80): at every start the alarm for the next 10-minute boundary is set at once, a round
   watchdog restarts a round that hangs, and the round's stage is kept in NVS (breadcrumbs) so the next start reports
   where the previous one stopped. The alarm is read back before the power-off (retried once, else `AlarmNotSet`).
@@ -52,7 +56,7 @@ firmware PRs.
 | Start | What happens |
 |---|---|
 | RTC alarm (battery) or timer wake (USB) | a scheduled round: measure; upload only at an upload moment |
-| power button on battery / wheel press on USB, paired module | **menu opens at once**, no round; closing it shows the last overview (kept in RTC memory and, since rc.19, in NVS); "Nu meten" measures |
+| power button on battery / turning the wheel on USB, paired module | **menu opens at once**, no round; closing it shows the last overview (kept in RTC memory and, since rc.19, in NVS); "Nu meten" measures |
 | right after pairing | "Gekoppeld" steps until the first measurement |
 | restart by the firmware (watchdog, crash, "Wifi opnieuw") | "Opgestart" and a round at once |
 | not paired | provisioning QR; footer **Scan met app · Aan**, or **Uit · Zet aan** while it is switched off |
@@ -81,6 +85,8 @@ menu instead of measuring at once; choose "Nu meten" for a measurement right awa
 * Footer: "verstuurd 12:00", with the weekday when not today ("verstuurd di 23:50"), or the number of measurements
   not yet uploaded. Battery nearly empty: a full-screen "Batterij bijna leeg" (with one beep series 08–21 h when
   switched on in the menu).
+* Rule for people: **turn the wheel to open the menu** (awake, or asleep on USB); when nothing happens the module is
+  off: **press the power button**, which switches it on and opens the menu.
 * Menu: Status (incl. next upload moment), Batterij, Nu meten, Wifi opnieuw, Smartphones (with presence detection).
 
 ## Pull requests in flight (energiegedrag-nl)

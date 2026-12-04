@@ -23,7 +23,7 @@ The screen refreshes with every measurement, so the numbers are at most 10 minut
 
 For example after a new router or a new Wi-Fi password:
 
-1. Press the dial on the side, choose **Wifi opnieuw** and then **Ja, wifi vergeten**. (If the screen does not work, hold the button on top of the module for 10 seconds, until the green light blinks 5 times.)
+1. Turn the dial on the side to open the menu, choose **Wifi opnieuw** and then **Ja, wifi vergeten**. (If the screen does not work, hold the button on top of the module for 10 seconds, until the green light blinks 5 times.)
 2. The module restarts and shows the QR code with **Scan met app**.
 3. Scan that QR code in the NeedForHeat app and follow the app.
 
@@ -33,7 +33,7 @@ Earlier measurements are kept. If the dial does not respond, see question 12.
 
 The module counts people by checking which registered smartphones are nearby. At the start, register your own smartphone and that of each housemate once; the neighbours' phones then do not count.
 
-1. Press the black dial on the side, choose **Smartphones** and press again. You see **SMARTPHONES:**.
+1. Turn the black dial on the side to open the menu, choose **Smartphones** and press the dial. You see **SMARTPHONES:**.
 2. Choose **+ toevoegen** and press the dial.
 3. On the smartphone, go to **Settings > Bluetooth**, switch Bluetooth on and tap **NeedForHeat_OK** as soon as it appears.
 4. A beep confirms the pairing; the smartphone's name appears in the list on the screen.
@@ -50,7 +50,7 @@ How it works: now and then the module sends a [Bluetooth name request](https://g
 
 ## 6. The screen has light or dark marks
 
-That is caused by sunlight or bright light on the e-ink screen. Press the dial and choose **Scherm verversen**: the screen is then fully redrawn. If the screen does not respond at all, hold the dial pressed for 10 seconds: after two beeps the module restarts. If the module is not on power, see question 12 first.
+That is caused by sunlight or bright light on the e-ink screen. Turn the dial to open the menu and choose **Scherm verversen**: the screen is then fully redrawn. If the screen does not respond at all, hold the dial pressed for 10 seconds: after two beeps the module restarts. If the module is not on power, see question 12 first.
 
 ## 7. The screen says *Batterij bijna leeg* or *laad nu op*
 
@@ -70,7 +70,7 @@ Only when the researcher asks for it, before pairing, and once:
 
 ## 10. What is in the menu?
 
-Press the dial on the side. Turn the dial up and down to choose, press to open (without power: see question 12 first):
+Turn the dial on the side up or down: the menu opens. Turn up and down to choose, press to open (without power: see question 12 first):
 
 - **Smartphones**: register or remove phones (question 4).
 - **Status**: name and version of the module, the Wi-Fi network, when data was last sent, how many measurements are waiting, and the CO₂ calibration.
@@ -88,18 +88,18 @@ The source code is on GitHub: [needforheat-living-room-module-firmware](https://
 
 ## 12. The dial does not respond
 
-Between two measurements the module sleeps, to save power. The e-ink screen keeps showing the last measurements, also while the module sleeps or is off. So the module looks awake, but **turning** the dial then does nothing.
+Between two measurements the module sleeps, or is switched off completely, to save power. The e-ink screen keeps showing the last measurements. So the module looks awake, also when it is not.
 
-**Press the dial** (do not turn it). With the USB cable and the adapter connected, that wakes the module and opens the menu at once. Choose what you want; after 2 minutes without using the dial it returns to the measurements and goes back to sleep. **Nu meten** in the menu measures at once; the regular measurements carry on.
+**Turn the dial up or down.** With the USB cable and the adapter connected, that wakes the module and opens the menu at once. Choose what you want and press the dial; after 2 minutes without using the dial it returns to the measurements and goes back to sleep. **Nu meten** in the menu measures at once; the regular measurements carry on.
 
-**Pressing does not work?** Then the module is probably running on its built-in battery: the USB cable is not connected, or the adapter is not in the socket. On the battery the module switches itself off completely between two measurements, and the dial does not respond.
+**Nothing happens?** Then the module is probably running on its built-in battery: the USB cable is not connected, or the adapter is not in the socket. On the battery the module switches itself off completely between two measurements, and then the dial cannot switch it on.
 
-- **With power (the easiest):** connect the USB cable and the adapter again and press the dial.
-- **Without power:** briefly press the power button on the side (not the dial). The module starts and measures. While it is busy and while you use the dial, the dial works; half a minute after you last used the dial, the module switches off until the next measurement.
+- **Briefly press the power button on the side** (not the dial). The module switches on and opens the menu. It stays on while you use the dial; half a minute after you last used the dial (2 minutes in the smartphones list), it switches off until the next measurement.
+- Or connect the USB cable and the adapter again and turn the dial.
 
 Do not hold the power button: after 10 seconds a long beep sounds and the module stays off until you switch it on again.
 
-If pressing the dial does not work with power connected either, unplug the USB cable for a moment and plug it back in. If that does not help, please contact us.
+If the dial does not respond with power connected either, unplug the USB cable for a moment and plug it back in. If that does not help, please contact us.
 
 ## Other questions?
 

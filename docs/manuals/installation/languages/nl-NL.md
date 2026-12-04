@@ -41,7 +41,8 @@ Scan in de NeedForHeat-app de QR-code op het scherm en volg de app.
 ## 4. Daarna
 
 - **Op batterij** meet de module elke 10 minuten en is hij daartussen uit: het scherm blijft de laatste meting tonen. Om de 3 uur (om 0, 3, 6, … uur) verstuurt hij de metingen; in de app ziet u ze daarom per 3 uur verschijnen.
-- **Aan het stopcontact** werkt het hetzelfde, maar is het menu met het wieltje altijd te openen.
+- **Het menu** opent u door aan het wieltje te draaien. Op batterij staat de module meestal uit: druk dan eerst kort op de aan/uit-knop, dan gaat hij aan en opent het menu.
+- **Aan het stopcontact** werkt het hetzelfde, maar opent draaien aan het wieltje het menu altijd.
 - Is de batterij bijna leeg, laad de module dan op met de USB-kabel. Hij blijft daarbij meten.
 
 Lukt het niet? Zie de [veelgestelde vragen](../../../faq/).

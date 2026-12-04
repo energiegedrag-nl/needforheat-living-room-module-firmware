@@ -20,7 +20,7 @@ Is the sensor (the separate block) not attached yet? Click it with its pins onto
 
 ## 2. Switch the module on
 
-The module is delivered switched off. The screen already shows **Woonkamer** and a QR code, with **Uit** (off) at the bottom: an e-ink screen keeps its image without power.
+The module is delivered switched off. The screen already shows **Woonkamer** and a QR code, with **Uit** (off) and **Zet aan** (switch on) at the bottom: an e-ink screen keeps its image without power.
 
 Briefly press the **power button on the side** (not the dial). The screen refreshes: the bottom now shows **Scan met app** and **Aan** (on).
 

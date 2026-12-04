@@ -20,7 +20,7 @@ Zit de sensor (het losse blokje) nog niet vast? Klik hem dan met de pennetjes op
 
 ## 2. Zet de module aan
 
-De module wordt uitgeschakeld geleverd. Het scherm toont dan al **Woonkamer** en een QR-code, met onderaan **Uit**: een e-inkscherm houdt het beeld vast zonder stroom.
+De module wordt uitgeschakeld geleverd. Het scherm toont dan al **Woonkamer** en een QR-code, met onderaan **Uit** en **Zet aan**: een e-inkscherm houdt het beeld vast zonder stroom.
 
 Druk kort op de **aan-knop aan de zijkant** (niet op het wieltje). Het scherm ververst: onderaan staat nu **Scan met app** en **Aan**.
 

@@ -23,17 +23,17 @@ Het scherm ververst bij elke meting, dus de getallen zijn hooguit 10 minuten oud
 
 Bijvoorbeeld bij een nieuwe router of een nieuw wifiwachtwoord:
 
-1. Druk het wieltje aan de zijkant in, kies **Wifi opnieuw** en daarna **Ja, wifi vergeten**. (Werkt het scherm niet, houd dan de knop bovenop de module 10 seconden ingedrukt, tot het groene lampje 5 keer knippert.)
+1. Draai aan het wieltje aan de zijkant om het menu te openen (op de batterij: druk eerst kort op de aan/uit-knop, zie vraag 12), kies **Wifi opnieuw** en daarna **Ja, wifi vergeten**. (Werkt het scherm niet, houd dan de knop bovenop de module 10 seconden ingedrukt, tot het groene lampje 5 keer knippert.)
 2. De module start opnieuw en toont de QR-code met **Scan met app**.
 3. Scan die QR-code in de NeedForHeat-app en volg de app.
 
-Uw eerdere metingen blijven bewaard.
+Uw eerdere metingen blijven bewaard. Reageert het wieltje niet, zie dan vraag 12.
 
 ## 4. Hoe laat ik smartphones meetellen?
 
 De module telt aanwezigen door te kijken welke aangemelde smartphones in de buurt zijn. Meld daarom aan het begin uw eigen smartphone en die van elke huisgenoot één keer aan; de telefoons van de buren tellen zo niet mee.
 
-1. Druk het zwarte wieltje aan de zijkant in, kies **Smartphones** en druk weer in. U ziet **SMARTPHONES:**.
+1. Draai aan het zwarte wieltje aan de zijkant om het menu te openen (op de batterij: druk eerst kort op de aan/uit-knop, zie vraag 12), kies **Smartphones** en druk het wieltje in. U ziet **SMARTPHONES:**.
 2. Kies **+ toevoegen** en druk het wieltje in.
 3. Ga op de smartphone naar **Instellingen > Bluetooth**, zet Bluetooth aan en tik op **NeedForHeat_OK** zodra die in de lijst staat.
 4. Een piep bevestigt de koppeling; de naam van de smartphone komt in de lijst op het scherm.
@@ -50,7 +50,7 @@ Hoe dat werkt: de module stuurt af en toe een [Bluetooth-naamverzoek](https://gi
 
 ## 6. Het scherm heeft lichte of donkere vlekken
 
-Dat komt door zonlicht of fel licht op het e-inkscherm. Druk het wieltje in en kies **Scherm verversen**: het scherm wordt dan volledig opnieuw getekend. Reageert het scherm helemaal niet meer, houd het wieltje dan 10 seconden ingedrukt: na twee piepjes start de module opnieuw.
+Dat komt door zonlicht of fel licht op het e-inkscherm. Draai aan het wieltje om het menu te openen en kies **Scherm verversen**: het scherm wordt dan volledig opnieuw getekend. Reageert het scherm helemaal niet meer, houd het wieltje dan 10 seconden ingedrukt: na twee piepjes start de module opnieuw. Zit de module niet aan de voeding, zie dan eerst vraag 12.
 
 ## 7. Het scherm zegt *Batterij bijna leeg* of *laad nu op*
 
@@ -58,7 +58,9 @@ De USB-voeding is los of de adapter zit niet in het stopcontact. Sluit hem weer 
 
 ## 8. Het scherm toont weer de QR-code met *Scan met app*
 
-De module is zijn koppeling kwijt, bijvoorbeeld na een wifi-reset (vraag 3) of omdat de onderzoeker hem heeft vrijgegeven. Scan de QR-code opnieuw in de app, of neem contact op als u dat niet verwachtte.
+De module is zijn koppeling kwijt, bijvoorbeeld na een wifi-reset (vraag 3) of omdat de onderzoeker hem heeft vrijgegeven. Staat er onderaan **Uit** en **Zet aan**, druk dan eerst kort op de aan/uit-knop. Scan de QR-code opnieuw in de app, of neem contact op als u dat niet verwachtte.
+
+Een QR-code met **Info? Scan!** is iets anders: dan is de module uitgezet (vraag 13).
 
 ## 9. Hoe kalibreer ik de CO₂-sensor?
 
@@ -70,7 +72,7 @@ Alleen als de onderzoeker daarom vraagt, vóór het koppelen, en één keer:
 
 ## 10. Wat staat er in het menu?
 
-Druk het wieltje aan de zijkant in. Met het wieltje omhoog en omlaag kiest u, met indrukken opent u:
+Draai het wieltje aan de zijkant omhoog of omlaag: het menu gaat open. Op de batterij drukt u eerst kort op de aan/uit-knop (vraag 12). Met omhoog en omlaag kiest u, met indrukken opent u:
 
 - **Smartphones**: telefoons aanmelden of verwijderen (vraag 4).
 - **Status**: naam en versie van de module, het wifinetwerk, wanneer er voor het laatst is verstuurd, hoeveel metingen nog wachten, en de CO₂-kalibratie.
@@ -80,11 +82,35 @@ Druk het wieltje aan de zijkant in. Met het wieltje omhoog en omlaag kiest u, me
 - **Info**: een QR-code naar deze handleiding.
 - **Wifi opnieuw**: de module vergeet het wifinetwerk en toont de QR-code (vraag 3). U moet dit bevestigen.
 - **Herstarten**: de module start opnieuw. U moet dit bevestigen.
-- **terug**: terug naar de metingen. Dat gebeurt ook vanzelf na 2 minuten.
+- **terug**: terug naar de metingen. Dat gebeurt ook vanzelf, een halve minuut nadat u het wieltje voor het laatst gebruikte.
 
 ## 11. Waar vind ik technische informatie?
 
 De broncode staat op GitHub: [needforheat-living-room-module-firmware](https://github.com/energiegedrag-nl/needforheat-living-room-module-firmware).
+
+## 12. Het wieltje reageert niet
+
+Tussen twee metingen slaapt de module of staat hij uit, om stroom te sparen. Het e-inkscherm houdt het laatste beeld vast, ook zonder stroom: de module lijkt wakker, ook als hij dat niet is. Wat u doet, hangt af van wat u ziet:
+
+- **Het scherm toont de metingen en de USB-kabel met adapter zit erin.** De module slaapt tussen twee metingen. Draai het wieltje omhoog of omlaag: hij wordt wakker en het menu gaat open.
+- **Het scherm toont de metingen, maar de USB-kabel zit er niet in** (of de adapter zit niet in het stopcontact). De module werkt op zijn batterij en staat tussen twee metingen uit; het wieltje kan hem dan niet aanzetten. Druk kort op de **aan/uit-knop aan de zijkant** (niet het wieltje): de module gaat aan en opent het menu.
+- **Het scherm toont een QR-code met *Info? Scan!*.** De module is uitgezet (vraag 13). Hij meet niet, ook niet aan de voeding, en het wieltje doet niets. Druk kort op de aan/uit-knop: de module gaat aan, opent het menu en meet weer elke 10 minuten.
+- **Het scherm toont een QR-code met onderaan *Uit* en *Zet aan*.** De module is nog niet gekoppeld en staat uit. Druk kort op de aan/uit-knop en koppel hem met de app (vraag 8).
+
+In het menu kiest u met omhoog en omlaag en drukt u het wieltje in om iets te openen. Zolang u het wieltje gebruikt, blijft de module wakker. Een halve minuut nadat u het voor het laatst gebruikte (in de lijst met smartphones 2 minuten) gaat hij terug naar de metingen en weer slapen, of op de batterij uit tot de volgende meting. De metingen gaan intussen gewoon door; **Nu meten** in het menu meet meteen.
+
+Houd de aan/uit-knop niet lang ingedrukt: na 10 seconden klinkt een lange piep en is de module uitgezet (vraag 13).
+
+Reageert de module ook zo niet, trek de USB-kabel er dan even uit en steek hem terug. Helpt dat niet, neem dan contact op.
+
+## 13. Hoe zet ik de module uit, en weer aan?
+
+Normaal hoeft dat niet: de module zet zichzelf tussen twee metingen uit. Vraagt de onderzoeker u de module uit te zetten, bijvoorbeeld aan het eind van de meetperiode:
+
+1. Houd de **aan/uit-knop aan de zijkant** 10 seconden ingedrukt, tot een lange piep.
+2. Het scherm toont een QR-code met **Info? Scan!**: die leidt naar deze handleiding. De module meet en verstuurt nu niets meer, ook niet als de USB-kabel erin zit. Het wieltje doet niets.
+
+Weer aanzetten: druk kort op de aan/uit-knop. De module gaat aan, opent het menu en meet weer elke 10 minuten. Voor de tijd dat hij uit stond, zijn er geen metingen.
 
 ## Andere vragen?
 

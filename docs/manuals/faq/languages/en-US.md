@@ -23,17 +23,17 @@ The screen refreshes with every measurement, so the numbers are at most 10 minut
 
 For example after a new router or a new Wi-Fi password:
 
-1. Press the dial on the side, choose **Wifi opnieuw** and then **Ja, wifi vergeten**. (If the screen does not work, hold the button on top of the module for 10 seconds, until the green light blinks 5 times.)
+1. Turn the dial on the side to open the menu (on battery: first briefly press the power button, see question 12), choose **Wifi opnieuw** and then **Ja, wifi vergeten**. (If the screen does not work, hold the button on top of the module for 10 seconds, until the green light blinks 5 times.)
 2. The module restarts and shows the QR code with **Scan met app**.
 3. Scan that QR code in the NeedForHeat app and follow the app.
 
-Earlier measurements are kept.
+Earlier measurements are kept. If the dial does not respond, see question 12.
 
 ## 4. How do I make smartphones count?
 
 The module counts people by checking which registered smartphones are nearby. At the start, register your own smartphone and that of each housemate once; the neighbours' phones then do not count.
 
-1. Press the black dial on the side, choose **Smartphones** and press again. You see **SMARTPHONES:**.
+1. Turn the black dial on the side to open the menu (on battery: first briefly press the power button, see question 12), choose **Smartphones** and press the dial. You see **SMARTPHONES:**.
 2. Choose **+ toevoegen** and press the dial.
 3. On the smartphone, go to **Settings > Bluetooth**, switch Bluetooth on and tap **NeedForHeat_OK** as soon as it appears.
 4. A beep confirms the pairing; the smartphone's name appears in the list on the screen.
@@ -50,7 +50,7 @@ How it works: now and then the module sends a [Bluetooth name request](https://g
 
 ## 6. The screen has light or dark marks
 
-That is caused by sunlight or bright light on the e-ink screen. Press the dial and choose **Scherm verversen**: the screen is then fully redrawn. If the screen does not respond at all, hold the dial pressed for 10 seconds: after two beeps the module restarts.
+That is caused by sunlight or bright light on the e-ink screen. Turn the dial to open the menu and choose **Scherm verversen**: the screen is then fully redrawn. If the screen does not respond at all, hold the dial pressed for 10 seconds: after two beeps the module restarts. If the module is not on power, see question 12 first.
 
 ## 7. The screen says *Batterij bijna leeg* or *laad nu op*
 
@@ -58,7 +58,9 @@ The USB power is disconnected or the adapter is not in the socket. Connect it ag
 
 ## 8. The screen shows the QR code with *Scan met app* again
 
-The module has lost its pairing, for example after a Wi-Fi reset (question 3) or because the researcher released it. Scan the QR code again in the app, or contact us if you did not expect this.
+The module has lost its pairing, for example after a Wi-Fi reset (question 3) or because the researcher released it. If **Uit** and **Zet aan** are shown at the bottom, first briefly press the power button. Scan the QR code again in the app, or contact us if you did not expect this.
+
+A QR code with **Info? Scan!** is something else: then the module has been switched off (question 13).
 
 ## 9. How do I calibrate the CO₂ sensor?
 
@@ -70,7 +72,7 @@ Only when the researcher asks for it, before pairing, and once:
 
 ## 10. What is in the menu?
 
-Press the dial on the side. Turn the dial up and down to choose, press to open:
+Turn the dial on the side up or down: the menu opens. On battery, first briefly press the power button (question 12). Turn up and down to choose, press to open:
 
 - **Smartphones**: register or remove phones (question 4).
 - **Status**: name and version of the module, the Wi-Fi network, when data was last sent, how many measurements are waiting, and the CO₂ calibration.
@@ -80,11 +82,35 @@ Press the dial on the side. Turn the dial up and down to choose, press to open:
 - **Info**: a QR code to this manual.
 - **Wifi opnieuw**: the module forgets the Wi-Fi network and shows the QR code (question 3). You have to confirm this.
 - **Herstarten**: the module restarts. You have to confirm this.
-- **terug**: back to the measurements. This also happens by itself after 2 minutes.
+- **terug**: back to the measurements. This also happens by itself, half a minute after you last used the dial.
 
 ## 11. Where can I find technical information?
 
 The source code is on GitHub: [needforheat-living-room-module-firmware](https://github.com/energiegedrag-nl/needforheat-living-room-module-firmware).
+
+## 12. The dial does not respond
+
+Between two measurements the module sleeps or is switched off, to save power. The e-ink screen keeps its last image, also without power: the module looks awake, also when it is not. What to do depends on what you see:
+
+- **The screen shows the measurements and the USB cable with adapter is connected.** The module sleeps between two measurements. Turn the dial up or down: it wakes up and the menu opens.
+- **The screen shows the measurements, but the USB cable is not connected** (or the adapter is not in the socket). The module runs on its battery and is off between two measurements; the dial cannot switch it on. Briefly press the **power button on the side** (not the dial): the module switches on and opens the menu.
+- **The screen shows a QR code with *Info? Scan!*.** The module has been switched off (question 13). It does not measure, not even on mains power, and the dial does nothing. Briefly press the power button: the module switches on, opens the menu and measures every 10 minutes again.
+- **The screen shows a QR code with *Uit* and *Zet aan* at the bottom.** The module has not been paired yet and is off. Briefly press the power button and pair it with the app (question 8).
+
+In the menu, up and down choose and pressing the dial opens. The module stays awake while you use the dial. Half a minute after you last used it (2 minutes in the smartphones list) it returns to the measurements and goes back to sleep, or on battery switches off until the next measurement. The measurements carry on meanwhile; **Nu meten** in the menu measures at once.
+
+Do not hold the power button: after 10 seconds a long beep sounds and the module is switched off (question 13).
+
+If the module still does not respond, unplug the USB cable for a moment and plug it back in. If that does not help, please contact us.
+
+## 13. How do I switch the module off, and on again?
+
+Normally you do not need to: the module switches itself off between two measurements. If the researcher asks you to switch it off, for example at the end of the measurement period:
+
+1. Hold the **power button on the side** for 10 seconds, until a long beep.
+2. The screen shows a QR code with **Info? Scan!**: it leads to this manual. The module now measures and sends nothing, not even with the USB cable connected. The dial does nothing.
+
+To switch it on again: briefly press the power button. The module switches on, opens the menu and measures every 10 minutes again. There are no measurements for the time it was off.
 
 ## Other questions?
 

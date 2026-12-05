@@ -42,7 +42,7 @@ In the NeedForHeat app, scan the QR code on the screen and follow the app.
 
 - **On battery** the module measures every 10 minutes and is off in between: the screen keeps showing the latest measurement. Every 3 hours (at 0, 3, 6, … o'clock) it sends the measurements, so in the app they appear per 3 hours.
 - **The menu** opens when you turn the dial. On battery the module is usually off: then first briefly press the power button; it switches on and opens the menu.
-- **On mains power** it works the same, but turning the dial always opens the menu.
+- **On mains power** it works the same, but turning the dial always opens the menu. Except when the module has been switched off (power button held for 10 seconds, the screen shows **Info? Scan!**): then briefly press the power button.
 - When the battery runs low, charge the module with the USB cable. It keeps measuring meanwhile.
 
 Does it not work? See the [frequently asked questions](../../../faq/).

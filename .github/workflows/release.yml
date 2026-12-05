@@ -24,8 +24,7 @@ jobs:
           - M5STACK_COREINK
 
         # One build for test and production: the app tells the device its server while provisioning (endpoint
-        # nfh-config, generic firmware v3.4); the built-in default is production, test is the only alternative
-        # (CONFIG_TWOMES_ALT_SERVER_HOSTNAMES in platformio.ini).
+        # nfh-config); the generic firmware's built-in default is production, with the test server as the only alternative.
 
     env:
       # Directory where the to-be-archived files are.
@@ -62,7 +61,6 @@ jobs:
       - name: Build PlatformIO project
         env:
           PLATFORMIO_ENV: ${{ matrix.platformio_env }}
-          PLATFORMIO_BUILD_FLAGS: -DCONFIG_TWOMES_PRODUCTION_SERVER
         run: pio run -e $PLATFORMIO_ENV
 
       # Create secure_boot_signing_key.pem from GH secret SECURE_BOOTLOADER_SIGNING_KEY.

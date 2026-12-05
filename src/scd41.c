@@ -48,7 +48,7 @@ void co2_set_temperature_offset(uint8_t address, float celsius)
 	uint16_t word = (uint16_t)(celsius * 65536.0f / 175.0f + 0.5f);
 	uint8_t value[2] = {(uint8_t)(word >> 8), (uint8_t)(word & 0xff)};
 	uint8_t cmd[5] = {SCD41_CMD_SET_TEMP_OFF, value[0], value[1], scd41_crc8(value, 2)};
-	twomes_i2c_write_port_1(address, cmd, sizeof cmd, I2C_SEND_STOP);
+	nfh_i2c_write_port_1(address, cmd, sizeof cmd, I2C_SEND_STOP);
 	vTaskDelay(SCD41_WAIT_MS / portTICK_PERIOD_MS);
 }
 
@@ -94,14 +94,14 @@ uint64_t co2_get_serial(uint8_t address)
 {
 	uint8_t cmd[2] = {SCD41_CMD_SERIALNUM};
 	// Write the get-serial command, do not stop the i2c communication:
-	twomes_i2c_write_port_1(address, &cmd[0], sizeof(cmd), I2C_SEND_NO_STOP);
+	nfh_i2c_write_port_1(address, &cmd[0], sizeof(cmd), I2C_SEND_NO_STOP);
 
 	// Wait for 1ms, SCD41 processing time
 	vTaskDelay(SCD41_WAIT_MS / portTICK_PERIOD_MS);
 
 	// Issue a read command:
 	uint8_t serialNumber[9]; // 3 16 bit numbers and 3 8-bit CRCs
-	twomes_i2c_read_port_1(address, &serialNumber[0], sizeof(serialNumber));
+	nfh_i2c_read_port_1(address, &serialNumber[0], sizeof(serialNumber));
 
 	// For debug: log the serial numbers, the received checksums and the calculated checksums:
 	uint8_t crc1, crc2, crc3; // SCD41 sends a crc after every word (16 bits)
@@ -125,16 +125,16 @@ uint8_t co2_disable_asc(uint8_t address)
 	uint8_t x[2] = {0, 0};
 	uint8_t disable_asc_cmd[5] = {SCD41_CMD_SET_ASC_EN, 0, 0, scd41_crc8(x, 2)}; // Command buffer with generated CRC, write 0x0000 to SET_ASC address
 	// Write to I2C:
-	twomes_i2c_write_port_1(address, disable_asc_cmd, sizeof disable_asc_cmd, I2C_SEND_STOP);
+	nfh_i2c_write_port_1(address, disable_asc_cmd, sizeof disable_asc_cmd, I2C_SEND_STOP);
 
 	vTaskDelay(SCD41_WAIT_MS / portTICK_PERIOD_MS); // Give SCD41 time for processing
 	// Perform read to check if disabling succeeded:
 	uint8_t check_asc_cmd[2] = {SCD41_CMD_GET_ASC_EN};
-	twomes_i2c_write_port_1(address, check_asc_cmd, sizeof check_asc_cmd, I2C_SEND_NO_STOP);
+	nfh_i2c_write_port_1(address, check_asc_cmd, sizeof check_asc_cmd, I2C_SEND_NO_STOP);
 	vTaskDelay(SCD41_WAIT_MS / portTICK_PERIOD_MS); // Give SCD41 time for processing
 	// Read the result:
 	uint8_t response_buffer[2];
-	twomes_i2c_read_port_1(address, response_buffer, sizeof response_buffer);
+	nfh_i2c_read_port_1(address, response_buffer, sizeof response_buffer);
 
 	// Debug print:
 	ESP_LOGD("ASC", "Received Response: %2X, %2X", response_buffer[0], response_buffer[1]);
@@ -146,7 +146,7 @@ esp_err_t co2_read(uint8_t address, uint16_t *buffer)
 {
 	// Send singleshot command:
 	uint8_t singleshot_cmd[2] = {SCD41_CMD_SINGLESHOT};
-	twomes_i2c_write_port_1(address, singleshot_cmd, sizeof singleshot_cmd, I2C_SEND_STOP);
+	nfh_i2c_write_port_1(address, singleshot_cmd, sizeof singleshot_cmd, I2C_SEND_STOP);
 
 	// wait
 	ESP_LOGD("CO2", "wait %d ms", SCD41_SINGLE_SHOT_DELAY_MS);
@@ -159,10 +159,10 @@ esp_err_t co2_read_measurement(uint8_t address, uint16_t *buffer)
 {
 	// Read the measurement:
 	uint8_t read_measurement_cmd[2] = {SCD41_CMD_READMEASURE};
-	twomes_i2c_write_port_1(address, read_measurement_cmd, sizeof read_measurement_cmd, I2C_SEND_NO_STOP);
+	nfh_i2c_write_port_1(address, read_measurement_cmd, sizeof read_measurement_cmd, I2C_SEND_NO_STOP);
 	vTaskDelay(SCD41_WAIT_MS / portTICK_PERIOD_MS);
 	uint8_t read_buffer[9]; // Read 3 words (16 bits) and 3 CRCs (8 bits)
-	twomes_i2c_read_port_1(address, read_buffer, sizeof read_buffer);
+	nfh_i2c_read_port_1(address, read_buffer, sizeof read_buffer);
 
 	// Perform CRC for each measurement:
 	uint8_t crc1, crc2, crc3;
@@ -200,7 +200,7 @@ esp_err_t co2_read_measurement(uint8_t address, uint16_t *buffer)
 esp_err_t co2_start_periodic(uint8_t address)
 {
 	uint8_t cmd[2] = {SCD41_CMD_START_PERIODIC};
-	twomes_i2c_write_port_1(address, cmd, sizeof cmd, I2C_SEND_STOP);
+	nfh_i2c_write_port_1(address, cmd, sizeof cmd, I2C_SEND_STOP);
 	vTaskDelay(SCD41_WAIT_MS / portTICK_PERIOD_MS);
 	return ESP_OK;
 }
@@ -208,7 +208,7 @@ esp_err_t co2_start_periodic(uint8_t address)
 esp_err_t co2_stop_periodic(uint8_t address)
 {
 	uint8_t cmd[2] = {SCD41_CMD_STOP_PERIODIC};
-	twomes_i2c_write_port_1(address, cmd, sizeof cmd, I2C_SEND_STOP);
+	nfh_i2c_write_port_1(address, cmd, sizeof cmd, I2C_SEND_STOP);
 	vTaskDelay(pdMS_TO_TICKS(500)); // the sensor needs 500 ms before the next command
 	return ESP_OK;
 }
@@ -219,11 +219,11 @@ esp_err_t co2_force_recalibration_to(uint8_t address, uint16_t target_ppm, int16
 	// wait 500 ms (co2_stop_periodic), then send this command. The caller does that.
 	uint8_t value[2] = {(uint8_t)(target_ppm >> 8), (uint8_t)(target_ppm & 0xff)};
 	uint8_t cmd[5] = {SCD41_CMD_FORCE_RECALIBRATION, value[0], value[1], scd41_crc8(value, 2)};
-	twomes_i2c_write_port_1(address, cmd, sizeof cmd, I2C_SEND_STOP);
+	nfh_i2c_write_port_1(address, cmd, sizeof cmd, I2C_SEND_STOP);
 	vTaskDelay(pdMS_TO_TICKS(500)); // 400 ms according to the datasheet, plus margin
 
 	uint8_t response[3];
-	twomes_i2c_read_port_1(address, response, sizeof response);
+	nfh_i2c_read_port_1(address, response, sizeof response);
 	if (scd41_crc8(response, 2) != response[2])
 		return ESP_ERR_INVALID_CRC;
 	uint16_t raw = ((uint16_t)response[0] << 8) | response[1];

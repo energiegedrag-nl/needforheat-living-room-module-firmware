@@ -5,3 +5,8 @@
 .vscode
 
 nvs.bin
+# ESP-IDF generates sdkconfig.<env> from sdkconfig.defaults; only the defaults are kept in git.
+sdkconfig
+sdkconfig.*
+!sdkconfig.defaults*
+!sdkconfig.secure.example

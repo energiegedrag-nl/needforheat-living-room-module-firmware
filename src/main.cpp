@@ -14,7 +14,7 @@
 #include <string>
 #include <vector>
 
-constexpr const char *DEVICE_TYPE_NAME = "twomes-co2-occupancy-scd41-m5coreink-firmware";
+constexpr const char *DEVICE_TYPE_NAME = "nfh-co2-occupancy-scd41-m5coreink-firmware";
 
 // CO2 calibration: a deliberate action before provisioning (GenericESP32Firmware::SetPreProvisioningAction), once per
 // flash, on battery, outdoors. Not on a button any more: a long press "up" (GPIO 37) clashed with the presence menu,

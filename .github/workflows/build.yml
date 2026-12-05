@@ -1,11 +1,12 @@
 name: Build CI
 on:
   push:
-    branches: [ main ]
+    # feat/esp-idf-6: the ESP-IDF 6 branch builds on every push, without a PR to main.
+    branches: [ main, 'feat/esp-idf-6' ]
     paths-ignore:
       - '**.md'
+  # Build every PR, whatever its base branch (also stacked PRs).
   pull_request:
-    branches: [ main ]
     paths-ignore:
       - '**.md'
   schedule:
@@ -40,5 +41,4 @@ jobs:
       - name: Build PlatformIO project
         env:
           PLATFORMIO_ENV: ${{ matrix.platformio_env }}
-          PLATFORMIO_BUILD_FLAGS: -DCONFIG_TWOMES_TEST_SERVER
         run: pio run -e $PLATFORMIO_ENV

@@ -1,12 +1,12 @@
 /**
- * Library for reading the SCD41 CO2 sensor on the Twomes room sensor node
+ * Library for reading the SCD41 CO2 sensor on the NeedForHeat living room module
  *
  * Author: Sjors
  * Date: July 2021
  */
 
-#ifndef _TWOMES_CO2SENSOR_H
-#define _TWOMES_CO2SENSOR_H
+#ifndef _NFH_SCD41_H
+#define _NFH_SCD41_H
 
 #ifdef __cplusplus
 extern "C"
@@ -110,4 +110,4 @@ float scd41_rh_raw_to_fraction(uint16_t raw);
 }
 #endif // __cplusplus
 
-#endif //_TWOMES_CO2SENSOR_H
+#endif //_NFH_SCD41_H

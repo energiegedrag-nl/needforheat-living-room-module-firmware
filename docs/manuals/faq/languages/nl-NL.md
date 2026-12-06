@@ -13,7 +13,10 @@ Daarnaast de batterijspanning, om te zien of de voeding aangesloten is.
 
 ## 2. Wat staat er op het scherm?
 
-- **Bovenaan**: wifi, de datum en de batterij (een bliksem: op de voeding).
+- **Bovenaan**: wifi, een meetlatje met de dag en tijd van de meting op het scherm, en de batterij:
+  - balkjes: de module werkt op zijn batterij; hoe meer balkjes, hoe voller;
+  - een bliksem: de module zit aan de USB-voeding;
+  - een plusje: de BatteryBASE onder de module laadt de batterij op uit zijn AAA-batterijen (alleen als u een BatteryBASE hebt). Dat duurt ongeveer 2 uur en gebeurt vanzelf, ongeveer eens per anderhalve dag.
 - **Midden**: de CO₂-concentratie in ppm; daaronder temperatuur, luchtvochtigheid en het aantal aanwezigen.
 - **Onderaan**: een wolkje met vinkje en de tijd waarop de laatste metingen zijn verstuurd. Een doorgestreept wolkje met *N metingen* betekent dat die metingen nog niet verstuurd zijn; de module bewaart ze en verstuurt ze later.
 
@@ -54,7 +57,7 @@ Dat komt door zonlicht of fel licht op het e-inkscherm. Draai aan het wieltje om
 
 ## 7. Het scherm zegt *Batterij bijna leeg* of *laad nu op*
 
-De USB-voeding is los of de adapter zit niet in het stopcontact. Sluit hem weer aan; de module meet gewoon verder. Bij *Batterij leeg* stopt de module tot de voeding weer aangesloten is. Hoe vol de batterij is en hoe lang hij nog meegaat, ziet u in het menu onder **Batterij**.
+De USB-voeding is los of de adapter zit niet in het stopcontact. Sluit hem weer aan; de module meet gewoon verder. Bij *Batterij leeg* stopt de module tot de voeding weer aangesloten is. Hoe vol de batterij is en hoe lang hij nog meegaat, ziet u in het menu onder **Batterij**. Met een BatteryBASE vraagt het scherm om nieuwe AAA-batterijen: vervang ze, of sluit de USB-voeding aan. Wilt u een piep als de batterij bijna leeg is, zet dan in het menu **Batterijpiep** aan.
 
 ## 8. Het scherm toont weer de QR-code met *Scan met app*
 
@@ -76,7 +79,8 @@ Draai het wieltje aan de zijkant omhoog of omlaag: het menu gaat open. Op de bat
 
 - **Smartphones**: telefoons aanmelden of verwijderen (vraag 4).
 - **Status**: naam en versie van de module, het wifinetwerk, wanneer er voor het laatst is verstuurd, hoeveel metingen nog wachten, en de CO₂-kalibratie.
-- **Batterij**: spanning, lading, of de voeding is aangesloten en hoe lang de batterij nog meegaat.
+- **Batterij**: spanning, lading, of de voeding is aangesloten en hoe lang de batterij nog meegaat. Met een BatteryBASE ook de spanning van de AAA-batterijen, hoeveel ze al hebben gegeven en of de BatteryBASE nu laadt.
+- **Batterijpiep**: zet een piep aan of uit voor als de batterij bijna leeg is. De module piept dan één keer drie keer kort, alleen tussen 8 en 21 uur. U moet dit bevestigen; bij aanzetten hoort u meteen hoe het klinkt.
 - **Nu meten**: de module meet en verstuurt meteen, bijvoorbeeld na een wijziging van het wifinetwerk.
 - **Scherm verversen**: tekent het scherm volledig opnieuw (vraag 6).
 - **Info**: een QR-code naar deze handleiding.

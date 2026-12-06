@@ -13,7 +13,10 @@ It also reports the battery voltage, to see whether the power supply is connecte
 
 ## 2. What is on the screen?
 
-- **Top**: Wi-Fi, the date and the battery (a lightning bolt: on power).
+- **Top**: Wi-Fi, a small ruler with the day and time of the measurement on the screen, and the battery:
+  - bars: the module runs on its battery; the more bars, the fuller;
+  - a lightning bolt: the module is on USB power;
+  - a plus: the BatteryBASE under the module is charging the battery from its AAA batteries (only if you have a BatteryBASE). That takes about 2 hours and happens by itself, about every day and a half.
 - **Middle**: the CO₂ concentration in ppm; below it temperature, humidity and the number of people present.
 - **Bottom**: a cloud with a tick and the time the latest measurements were sent. A crossed-out cloud with *N metingen* means those measurements have not been sent yet; the module keeps them and sends them later.
 
@@ -54,7 +57,7 @@ That is caused by sunlight or bright light on the e-ink screen. Turn the dial to
 
 ## 7. The screen says *Batterij bijna leeg* or *laad nu op*
 
-The USB power is disconnected or the adapter is not in the socket. Connect it again; the module keeps measuring. With *Batterij leeg* the module stops until power is connected again. The menu item **Batterij** shows how full the battery is and how long it will last.
+The USB power is disconnected or the adapter is not in the socket. Connect it again; the module keeps measuring. With *Batterij leeg* the module stops until power is connected again. The menu item **Batterij** shows how full the battery is and how long it will last. With a BatteryBASE the screen asks for new AAA batteries: replace them, or connect the USB power. If you want a beep when the battery is nearly empty, switch on **Batterijpiep** in the menu.
 
 ## 8. The screen shows the QR code with *Scan met app* again
 
@@ -76,7 +79,8 @@ Turn the dial on the side up or down: the menu opens. On battery, first briefly 
 
 - **Smartphones**: register or remove phones (question 4).
 - **Status**: name and version of the module, the Wi-Fi network, when data was last sent, how many measurements are waiting, and the CO₂ calibration.
-- **Batterij**: voltage, charge, whether power is connected and how long the battery will last.
+- **Batterij**: voltage, charge, whether power is connected and how long the battery will last. With a BatteryBASE also the voltage of the AAA batteries, how much they have given so far and whether the BatteryBASE is charging now.
+- **Batterijpiep**: switches a beep on or off for when the battery is nearly empty. The module then beeps three short times, once, only between 8:00 and 21:00. You have to confirm this; when you switch it on you hear at once what it sounds like.
 - **Nu meten**: the module measures and sends at once, for example after a change of Wi-Fi network.
 - **Scherm verversen**: redraws the screen completely (question 6).
 - **Info**: a QR code to this manual.

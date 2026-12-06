@@ -69,11 +69,18 @@ For the [SCD41 sensor](https://sensirion.com/products/catalog/SCD41/):
 
 ## Features
 
-Ready:
-* Measure and upload properties according to the to the [table above](#general-info).
-* support the [M5Stack CO2L unit (SCD41)](https://docs.m5stack.com/en/unit/co2l) or the [Seeed Grove SCD41 module](https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD41-p-5025.html), connected via the [CoreInk-HY2.0 4P Port](https://docs.m5stack.com/en/core/coreink).
-* Built on [generic firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware#features) v3.4: provisioning with QR code v2 and a choice of test or production server, the provisioning steps and an overview of CO2, temperature, humidity, Wi-Fi, battery and the last upload on the e-ink screen, a menu on the dial (Status, Batterij, Nu meten, Info, Wifi opnieuw, Herstarten), an "Info? Scan!" QR code of the campaign's information page, and measuring at once after a start.
-* Persistent buffer partition `nfhbuf` (128 KiB, about 3 days of measurements), so measurements survive power loss and periods without Wi-Fi.
+Ready (v2.0.0 release candidates, being field tested on battery):
+* Measure and upload the properties in the [table above](#measurements): CO₂, temperature and humidity every 10 minutes, and the number of registered smartphones present (Bluetooth name requests).
+* Support for the [M5Stack CO2L unit (SCD41)](https://docs.m5stack.com/en/unit/co2l) or the [Seeed Grove SCD41 module](https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD41-p-5025.html), connected via the [CoreInk-HY2.0 4P Port](https://docs.m5stack.com/en/core/coreink); CO₂ calibration outdoors from the dial (see the [FAQ](docs/manuals/faq/languages/en-US.md)).
+* Built on the [generic firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware#features) v3 line (ESP-IDF 6), which gives:
+  * provisioning with the NeedForHeat app (QR code v2); one build for test and production (production built in, the test server chosen while provisioning);
+  * an e-ink overview of CO₂, temperature, humidity, people present, date, Wi-Fi, battery and the last upload, and a menu on the dial (Status, Batterij, Batterijpiep, Nu meten, Scherm verversen, Info, Wifi opnieuw, Herstarten, Smartphones);
+  * on battery the module is **off between rounds** (the real-time clock switches it on every 10 minutes) and uses Wi-Fi only at the **upload moments** of the server's schedule (default every 3 hours), with retries after 1, 2, 4, 8 … rounds; on USB it uploads every round;
+  * a battery estimate (charge and hours left, learned per device) with warnings and an optional beep;
+  * optional [M5Stack BatteryBASE](https://github.com/energiegedrag-nl/needforheat-battery-base-hardware): its AAA cells top up the LiPo, and what they have left counts in the hours left;
+  * at a new firmware version the module reports its version and intervals to the server.
+* Persistent buffer partition `nfhbuf` (128 KiB, about 3 days of measurements), so measurements survive power loss and periods without Wi-Fi; a filling buffer is thinned rather than cut.
+* Manuals (installation and FAQ, Dutch and English) in [docs/manuals](docs/manuals).
 
 To-do: see [TODO.md](TODO.md).
 

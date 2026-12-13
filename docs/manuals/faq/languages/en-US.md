@@ -13,6 +13,8 @@ It also reports the battery voltage, to see whether the power supply is connecte
 
 ## 2. What is on the screen?
 
+![the screen with measurements](../assets/screen-measurements.jpg)
+
 - **Top**: Wi-Fi, a small ruler with the day and time of the measurement on the screen, and the battery:
   - bars: the module runs on its battery; the more bars, the fuller;
   - a lightning bolt: the module is on USB power;
@@ -56,6 +58,8 @@ How it works: now and then the module sends a [Bluetooth name request](https://g
 That is caused by sunlight or bright light on the e-ink screen. Turn the dial to open the menu and choose **Scherm verversen**: the screen is then fully redrawn. If the screen does not respond at all, hold the dial pressed for 10 seconds: after two beeps the module restarts. If the module is not on power, see question 12 first.
 
 ## 7. The screen says *Batterij bijna leeg* or *laad nu op*
+
+![the screen when the battery is almost empty](../assets/screen-battery-low.jpg)
 
 The USB power is disconnected or the adapter is not in the socket. Connect it again; the module keeps measuring. With *Batterij leeg* the module stops until power is connected again. The menu item **Batterij** shows how full the battery is and how long it will last. With a BatteryBASE the screen asks for new AAA batteries: replace them, or connect the USB power. If you want a beep when the battery is nearly empty, switch on **Batterijpiep** in the menu.
 

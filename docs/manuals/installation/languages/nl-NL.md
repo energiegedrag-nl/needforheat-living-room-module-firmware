@@ -22,13 +22,13 @@ Zit de sensor (het losse blokje) nog niet vast? Klik hem dan met de pennetjes op
 
 De module wordt uitgeschakeld geleverd. Het scherm toont dan al **Woonkamer** en een QR-code, met onderaan **Uit** en **Zet aan**: een e-inkscherm houdt het beeld vast zonder stroom.
 
+![uitgeschakelde woonkamermodule, nog niet gekoppeld](../assets/device-off.jpg)
+
 Druk kort op de **aan-knop aan de zijkant** (niet op het wieltje). Het scherm ververst: onderaan staat nu **Scan met app** en **Aan**.
 
 Koppel binnen 15 minuten (stap 3). Lukt dat niet, dan schakelt de module zichzelf weer uit en staat er **Uit** onderaan; druk dan opnieuw op de aan-knop.
 
 Wilt u de module liever aan het stopcontact laten werken? Steek dan de USB-kabel in de module en de adapter in het stopcontact; de module gaat vanzelf aan.
-
-![aangesloten woonkamermodule](../assets/device-installed.jpg)
 
 ## 3. Koppel de module met de app
 
@@ -39,6 +39,8 @@ Scan in de NeedForHeat-app de QR-code op het scherm en volg de app.
 - Houd de app open tot die meldt dat de eerste meting binnen is. Daarna toont het scherm de metingen.
 
 ## 4. Daarna
+
+![woonkamermodule die meet](../assets/device-installed.jpg)
 
 - **Op batterij** meet de module elke 10 minuten en is hij daartussen uit: het scherm blijft de laatste meting tonen. Om de 3 uur (om 0, 3, 6, … uur) verstuurt hij de metingen; in de app ziet u ze daarom per 3 uur verschijnen.
 - **Het menu** opent u door aan het wieltje te draaien. Op batterij staat de module meestal uit: druk dan eerst kort op de aan/uit-knop, dan gaat hij aan en opent het menu.

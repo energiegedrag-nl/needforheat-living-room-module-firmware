@@ -35,6 +35,8 @@ For the Brains4Buildings project, we developed an integrated solution that was u
 | [SCD41](https://sensirion.com/products/catalog/SCD41/)  | `temp_in__degC`         | °C   | %.1f   | 0:10:00           | Air temperature                        |
 | Bluetooth  | `occupancy__p`         | [-]   | %u   | 0:10:00           | number of smartphones responding to Bluetooth name request                        |
 
+In the NeedForHeat app, CO₂, temperature, humidity and occupancy are the main charts; battery, BatteryBASE and calibration are diagnostics. This is set in [docs/manuals/charts.json](docs/manuals/charts.json), served by the manual server with the manuals (format: [needforheat-manual-server](https://github.com/energiegedrag-nl/needforheat-manual-server/blob/main/docs/device-repo-manuals.md)).
+
 This data can be analyzed to determine changes in the ventilation ratio of a room, which enables research into the accuracy of learning the thermal characteristics of residential buildings via a dynamic heat balance model.
 
 ## Deploying

@@ -22,13 +22,13 @@ Is the sensor (the separate block) not attached yet? Click it with its pins onto
 
 The module is delivered switched off. The screen already shows **Woonkamer** and a QR code, with **Uit** (off) and **Zet aan** (switch on) at the bottom: an e-ink screen keeps its image without power.
 
+![living room module switched off, not paired yet](../assets/device-off.jpg)
+
 Briefly press the **power button on the side** (not the dial). The screen refreshes: the bottom now shows **Scan met app** and **Aan** (on).
 
 Pair within 15 minutes (step 3). Otherwise the module switches itself off again and shows **Uit**; then press the power button again.
 
 Prefer to run the module on mains power? Plug the USB cable into the module and the adapter into a power outlet; the module switches on by itself.
-
-![connected living room module](../assets/device-installed.jpg)
 
 ## 3. Pair the module with the app
 
@@ -39,6 +39,8 @@ In the NeedForHeat app, scan the QR code on the screen and follow the app.
 - Keep the app open until it reports that the first measurement has arrived. The screen then shows the measurements.
 
 ## 4. Afterwards
+
+![living room module measuring](../assets/device-installed.jpg)
 
 - **On battery** the module measures every 10 minutes and is off in between: the screen keeps showing the latest measurement. Every 3 hours (at 0, 3, 6, … o'clock) it sends the measurements, so in the app they appear per 3 hours.
 - **The menu** opens when you turn the dial. On battery the module is usually off: then first briefly press the power button; it switches on and opens the menu.

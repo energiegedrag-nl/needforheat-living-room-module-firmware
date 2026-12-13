@@ -13,6 +13,8 @@ Daarnaast de batterijspanning, om te zien of de voeding aangesloten is.
 
 ## 2. Wat staat er op het scherm?
 
+![het scherm met metingen](../assets/screen-measurements.jpg)
+
 - **Bovenaan**: wifi, een meetlatje met de dag en tijd van de meting op het scherm, en de batterij:
   - balkjes: de module werkt op zijn batterij; hoe meer balkjes, hoe voller;
   - een bliksem: de module zit aan de USB-voeding;
@@ -56,6 +58,8 @@ Hoe dat werkt: de module stuurt af en toe een [Bluetooth-naamverzoek](https://gi
 Dat komt door zonlicht of fel licht op het e-inkscherm. Draai aan het wieltje om het menu te openen en kies **Scherm verversen**: het scherm wordt dan volledig opnieuw getekend. Reageert het scherm helemaal niet meer, houd het wieltje dan 10 seconden ingedrukt: na twee piepjes start de module opnieuw. Zit de module niet aan de voeding, zie dan eerst vraag 12.
 
 ## 7. Het scherm zegt *Batterij bijna leeg* of *laad nu op*
+
+![het scherm bij een bijna lege batterij](../assets/screen-battery-low.jpg)
 
 De USB-voeding is los of de adapter zit niet in het stopcontact. Sluit hem weer aan; de module meet gewoon verder. Bij *Batterij leeg* stopt de module tot de voeding weer aangesloten is. Hoe vol de batterij is en hoe lang hij nog meegaat, ziet u in het menu onder **Batterij**. Met een BatteryBASE vraagt het scherm om nieuwe AAA-batterijen: vervang ze, of sluit de USB-voeding aan. Wilt u een piep als de batterij bijna leeg is, zet dan in het menu **Batterijpiep** aan.
 

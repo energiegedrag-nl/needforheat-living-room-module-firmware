@@ -20,7 +20,7 @@ It also reports the battery voltage, to see whether the power supply is connecte
   - a lightning bolt: the module is on USB power;
   - a plus: the BatteryBASE under the module is charging the battery from its AAA batteries (only if you have a BatteryBASE). That takes about 2 hours and happens by itself, about every day and a half.
 - **Middle**: the CO₂ concentration in ppm; below it temperature, humidity and the number of people present.
-- **Bottom**: a cloud with a tick and the time the latest measurements were sent. A crossed-out cloud with *N metingen* means those measurements have not been sent yet; the module keeps them and sends them later.
+- **Bottom**: a cloud with a tick and the time the latest measurements were sent. A crossed-out cloud with *N metingen* means those measurements have not been sent yet; the module keeps them and sends them later. **AAA leeg** (AAA empty) at the bottom right means the AAA batteries in the BatteryBASE are empty; see question 7.
 
 The screen refreshes with every measurement, so the numbers are at most 10 minutes old.
 
@@ -62,6 +62,8 @@ That is caused by sunlight or bright light on the e-ink screen. Turn the dial to
 ![the screen when the battery is almost empty](../assets/screen-battery-low.jpg)
 
 The USB power is disconnected or the adapter is not in the socket. Connect it again; the module keeps measuring. With *Batterij leeg* the module stops until power is connected again. The menu item **Batterij** shows how full the battery is and how long it will last. With a BatteryBASE the screen asks for new AAA batteries: replace them, or connect the USB power. If you want a beep when the battery is nearly empty, switch on **Batterijpiep** in the menu.
+
+Does the bottom right say **AAA leeg** (AAA empty), without another message? Then the AAA batteries in the BatteryBASE are empty and the BatteryBASE no longer charges. The module runs a few more days on its own battery; a day before that is empty, the screen asks *vervang AAA* (replace AAA). Replace the AAA batteries when it suits you in those days; the module notices by itself. Rechargeable batteries can simply be recharged: the BatteryBASE stops in time, so they are not damaged.
 
 ## 8. The screen shows the QR code with *Scan met app* again
 

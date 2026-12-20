@@ -9,7 +9,7 @@ Elke 10 minuten:
 - de luchtvochtigheid;
 - hoeveel aangemelde smartphones thuis zijn (zie vraag 4).
 
-Daarnaast de batterijspanning, om te zien of de voeding aangesloten is.
+Daarnaast de batterijspanning, om te zien hoe vol de batterij is.
 
 ## 2. Wat staat er op het scherm?
 
@@ -18,7 +18,7 @@ Daarnaast de batterijspanning, om te zien of de voeding aangesloten is.
 - **Bovenaan**: wifi, een meetlatje met de dag en tijd van de meting op het scherm, en de batterij:
   - balkjes: de module werkt op zijn batterij; hoe meer balkjes, hoe voller;
   - een bliksem: de module zit aan de USB-voeding;
-  - een plusje: de BatteryBASE onder de module laadt de batterij op uit zijn AAA-batterijen (alleen als u een BatteryBASE hebt). Dat duurt ongeveer 2 uur en gebeurt vanzelf, ongeveer eens per anderhalve dag.
+  - een plusje: de BatteryBASE (de batterijhouder achter op de module) laadt de batterij op uit zijn AAA-batterijen. Dat duurt ongeveer 2 uur en gebeurt vanzelf, ongeveer eens per anderhalve dag.
 - **Midden**: de CO₂-concentratie in ppm; daaronder temperatuur, luchtvochtigheid en het aantal aanwezigen.
 - **Onderaan**: een wolkje met vinkje en de tijd waarop de laatste metingen zijn verstuurd. Een doorgestreept wolkje met *N metingen* betekent dat die metingen nog niet verstuurd zijn; de module bewaart ze en verstuurt ze later. Staat rechtsonder **AAA leeg**, dan zijn de AAA-batterijen in de BatteryBASE op; zie vraag 7.
 
@@ -61,7 +61,7 @@ Dat komt door zonlicht of fel licht op het e-inkscherm. Draai aan het wieltje om
 
 ![het scherm bij een bijna lege batterij](../assets/screen-battery-low.jpg)
 
-De USB-voeding is los of de adapter zit niet in het stopcontact. Sluit hem weer aan; de module meet gewoon verder. Bij *Batterij leeg* stopt de module tot de voeding weer aangesloten is. Hoe vol de batterij is en hoe lang hij nog meegaat, ziet u in het menu onder **Batterij**. Met een BatteryBASE vraagt het scherm om nieuwe AAA-batterijen: vervang ze, of sluit de USB-voeding aan. Wilt u een piep als de batterij bijna leeg is, zet dan in het menu **Batterijpiep** aan.
+Vervang de 3 AAA-batterijen in de BatteryBASE (de batterijhouder achter op de module); de module meet gewoon verder. Een eigen USB-C-kabel met adapter aansluiten kan ook. Gebruikt u de module aan het stopcontact, dan is de kabel of de adapter los. Bij *Batterij leeg* stopt de module tot er weer stroom is. Hoe vol de batterij is en hoe lang hij nog meegaat, ziet u in het menu onder **Batterij**. Wilt u een piep als de batterij bijna leeg is, zet dan in het menu **Batterijpiep** aan.
 
 Staat er rechtsonder **AAA leeg**, zonder andere melding? Dan zijn de AAA-batterijen in de BatteryBASE op en laadt de BatteryBASE niet meer. De module werkt nog een paar dagen op zijn eigen batterij; een dag voor die leeg is, vraagt het scherm *vervang AAA*. Vervang de AAA-batterijen wanneer het u uitkomt in die dagen; de module merkt dat zelf. Oplaadbare batterijen kunt u gewoon weer opladen: de BatteryBASE stopt op tijd, zodat ze niet beschadigen.
 
@@ -111,7 +111,7 @@ In het menu kiest u met omhoog en omlaag en drukt u het wieltje in om iets te op
 
 Houd de aan/uit-knop niet lang ingedrukt: na 10 seconden klinkt een lange piep en is de module uitgezet (vraag 13).
 
-Reageert de module ook zo niet, trek de USB-kabel er dan even uit en steek hem terug. Helpt dat niet, neem dan contact op.
+Reageert de module ook zo niet, controleer dan of de AAA-batterijen leeg zijn (vraag 7). Zit de module aan het stopcontact, trek de USB-kabel er dan even uit en steek hem terug. Helpt dat niet, neem dan contact op.
 
 ## 13. Hoe zet ik de module uit, en weer aan?
 

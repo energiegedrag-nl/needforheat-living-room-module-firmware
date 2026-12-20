@@ -9,7 +9,7 @@ Every 10 minutes:
 - the humidity;
 - how many registered smartphones are at home (see question 4).
 
-It also reports the battery voltage, to see whether the power supply is connected.
+It also reports the battery voltage, to see how full the battery is.
 
 ## 2. What is on the screen?
 
@@ -18,7 +18,7 @@ It also reports the battery voltage, to see whether the power supply is connecte
 - **Top**: Wi-Fi, a small ruler with the day and time of the measurement on the screen, and the battery:
   - bars: the module runs on its battery; the more bars, the fuller;
   - a lightning bolt: the module is on USB power;
-  - a plus: the BatteryBASE under the module is charging the battery from its AAA batteries (only if you have a BatteryBASE). That takes about 2 hours and happens by itself, about every day and a half.
+  - a plus: the BatteryBASE (the battery holder on the back of the module) is charging the battery from its AAA batteries. That takes about 2 hours and happens by itself, about every day and a half.
 - **Middle**: the CO₂ concentration in ppm; below it temperature, humidity and the number of people present.
 - **Bottom**: a cloud with a tick and the time the latest measurements were sent. A crossed-out cloud with *N metingen* means those measurements have not been sent yet; the module keeps them and sends them later. **AAA leeg** (AAA empty) at the bottom right means the AAA batteries in the BatteryBASE are empty; see question 7.
 
@@ -61,7 +61,7 @@ That is caused by sunlight or bright light on the e-ink screen. Turn the dial to
 
 ![the screen when the battery is almost empty](../assets/screen-battery-low.jpg)
 
-The USB power is disconnected or the adapter is not in the socket. Connect it again; the module keeps measuring. With *Batterij leeg* the module stops until power is connected again. The menu item **Batterij** shows how full the battery is and how long it will last. With a BatteryBASE the screen asks for new AAA batteries: replace them, or connect the USB power. If you want a beep when the battery is nearly empty, switch on **Batterijpiep** in the menu.
+Replace the 3 AAA batteries in the BatteryBASE (the battery holder on the back of the module); the module keeps measuring. Connecting a USB-C cable and adapter of your own also works. If you use the module on mains power, the cable or the adapter is loose. With *Batterij leeg* the module stops until it has power again. The menu item **Batterij** shows how full the battery is and how long it will last. If you want a beep when the battery is nearly empty, switch on **Batterijpiep** in the menu.
 
 Does the bottom right say **AAA leeg** (AAA empty), without another message? Then the AAA batteries in the BatteryBASE are empty and the BatteryBASE no longer charges. The module runs a few more days on its own battery; a day before that is empty, the screen asks *vervang AAA* (replace AAA). Replace the AAA batteries when it suits you in those days; the module notices by itself. Rechargeable batteries can simply be recharged: the BatteryBASE stops in time, so they are not damaged.
 
@@ -111,7 +111,7 @@ In the menu, up and down choose and pressing the dial opens. The module stays aw
 
 Do not hold the power button: after 10 seconds a long beep sounds and the module is switched off (question 13).
 
-If the module still does not respond, unplug the USB cable for a moment and plug it back in. If that does not help, please contact us.
+If the module still does not respond, check whether the AAA batteries are empty (question 7). If the module is on mains power, unplug the USB cable for a moment and plug it back in. If that does not help, please contact us.
 
 ## 13. How do I switch the module off, and on again?
 

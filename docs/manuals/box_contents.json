@@ -2,11 +2,11 @@
   "nl-NL": [
     "module met scherm (M5Stack CoreInk)",
     "batterijhouder (BatteryBASE), met 3 AAA-batterijen er al in",
-    "CO₂-sensor (M5Stack CO2L) met een kort kabeltje met vier gekleurde draden"
+    "CO₂-sensor (M5Stack CO2L) met kort, gekleurd kabeltje"
   ],
   "en-US": [
     "module with screen (M5Stack CoreInk)",
     "battery holder (BatteryBASE), with 3 AAA batteries already in it",
-    "CO₂ sensor (M5Stack CO2L) with a short cable with four coloured wires"
+    "CO₂ sensor (M5Stack CO2L) with short, coloured cable"
   ]
 }

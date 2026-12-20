@@ -11,6 +11,7 @@ Items that touch several repositories are written out in full in one *lead* repo
 
 ## Soon: robustness and correctness
 
+- [ ] <a id="photos"></a>**New photos for the manual.** (1) The parts as they lie in the box, next to each other: CoreInk, BatteryBASE with batteries, CO2L with its cable. (2) How the BatteryBASE clicks onto the back. (3) The screen that asks for new AAA batteries, for FAQ 7 (the photo there asks for USB power).
 - [ ] <a id="rhswap"></a>**Check humidity and temperature property mapping.** Values of `relativeHumidity` and `roomTempCO2` looked swapped in earlier data. Check the mapping in the firmware and fix it if needed. If old data is affected, correct it during preprocessing rather than in the stored data.
 - [ ] <a id="lrmgaps"></a>**Investigate data gaps of the living room module.** Some modules had gaps or a clock that did not sync with NTP. Re-check with the current firmware (no reboot on outage, plausible timestamps, persistent buffer). Known causes: 1970 timestamps when NTP fails, 2036 when the RTC lost all power. Also affects: needforheat-generic-firmware.
 - [ ] → Make OTA updates trustworthy and staged — see [needforheat-generic-firmware](https://github.com/energiegedrag-nl/needforheat-generic-firmware/blob/main/TODO.md#ota)

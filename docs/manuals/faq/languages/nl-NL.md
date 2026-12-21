@@ -28,7 +28,7 @@ Het scherm ververst bij elke meting, dus de getallen zijn hooguit 10 minuten oud
 
 Bijvoorbeeld bij een nieuwe router of een nieuw wifiwachtwoord:
 
-1. Draai aan het wieltje aan de zijkant om het menu te openen (op de batterij: druk eerst kort op de aan/uit-knop, zie vraag 12), kies **Wifi opnieuw** en daarna **Ja, wifi vergeten**. (Werkt het scherm niet, houd dan de knop bovenop de module 10 seconden ingedrukt, tot het groene lampje 5 keer knippert.)
+1. Draai aan het wieltje aan de zijkant om het menu te openen (op de batterij: druk eerst kort op de aan/uit-knop, zie vraag 12), kies **Wifi opnieuw** en daarna **Ja, wifi vergeten**. (Werkt het scherm niet, houd dan eerst het wieltje 10 seconden ingedrukt: na twee piepjes start de module opnieuw en wordt het scherm volledig opnieuw getekend.)
 2. De module start opnieuw en toont de QR-code met **Scan met app**.
 3. Scan die QR-code in de NeedForHeat-app en volg de app.
 
@@ -91,6 +91,7 @@ Draai het wieltje aan de zijkant omhoog of omlaag: het menu gaat open. Op de bat
 - **Scherm verversen**: tekent het scherm volledig opnieuw (vraag 6).
 - **Info**: een QR-code naar deze handleiding.
 - **Wifi opnieuw**: de module vergeet het wifinetwerk en toont de QR-code (vraag 3). U moet dit bevestigen.
+- **Uitzetten**: de module zet zichzelf uit tot u kort op de aan/uit-knop drukt (vraag 13). U moet dit bevestigen.
 - **Herstarten**: de module start opnieuw. U moet dit bevestigen.
 - **terug**: terug naar de metingen. Dat gebeurt ook vanzelf, een halve minuut nadat u het wieltje voor het laatst gebruikte.
 
@@ -109,7 +110,7 @@ Tussen twee metingen slaapt de module of staat hij uit, om stroom te sparen. Het
 
 In het menu kiest u met omhoog en omlaag en drukt u het wieltje in om iets te openen. Zolang u het wieltje gebruikt, blijft de module wakker. Een halve minuut nadat u het voor het laatst gebruikte (in de lijst met smartphones 2 minuten) gaat hij terug naar de metingen en weer slapen, of op de batterij uit tot de volgende meting. De metingen gaan intussen gewoon door; **Nu meten** in het menu meet meteen.
 
-Houd de aan/uit-knop niet lang ingedrukt: na 10 seconden klinkt een lange piep en is de module uitgezet (vraag 13).
+De aan/uit-knop en de knop bovenop openen alleen het menu, ook als u ze lang ingedrukt houdt. Uitzetten en wifi opnieuw kiest u in het menu (vraag 13 en 3).
 
 Reageert de module ook zo niet, controleer dan of de AAA-batterijen leeg zijn (vraag 7). Zit de module aan het stopcontact, trek de USB-kabel er dan even uit en steek hem terug. Helpt dat niet, neem dan contact op.
 
@@ -117,8 +118,11 @@ Reageert de module ook zo niet, controleer dan of de AAA-batterijen leeg zijn (v
 
 Normaal hoeft dat niet: de module zet zichzelf tussen twee metingen uit. Vraagt de onderzoeker u de module uit te zetten, bijvoorbeeld aan het eind van de meetperiode:
 
-1. Houd de **aan/uit-knop aan de zijkant** 10 seconden ingedrukt, tot een lange piep.
-2. Het scherm toont een QR-code met **Info? Scan!**: die leidt naar deze handleiding. De module meet en verstuurt nu niets meer, ook niet als de USB-kabel erin zit. Het wieltje doet niets.
+1. Open het menu: draai aan het wieltje (op de batterij: druk eerst kort op de **aan/uit-knop aan de zijkant**, zie vraag 12).
+2. Kies **Uitzetten** en daarna **Ja, uitzetten**.
+3. U hoort een lange piep en het scherm toont een QR-code met **Info? Scan!**: die leidt naar deze handleiding. De module meet en verstuurt nu niets meer, ook niet als de USB-kabel erin zit, en zet zichzelf ook niet meer aan voor de volgende meting. Het wieltje doet niets.
+
+De metingen van voor het uitzetten blijven bewaard en worden verstuurd zodra de module weer aan staat.
 
 Weer aanzetten: druk kort op de aan/uit-knop. De module gaat aan, opent het menu en meet weer elke 10 minuten. Voor de tijd dat hij uit stond, zijn er geen metingen.
 

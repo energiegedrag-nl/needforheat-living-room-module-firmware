@@ -28,7 +28,7 @@ The screen refreshes with every measurement, so the numbers are at most 10 minut
 
 For example after a new router or a new Wi-Fi password:
 
-1. Turn the dial on the side to open the menu (on battery: first briefly press the power button, see question 12), choose **Wifi opnieuw** and then **Ja, wifi vergeten**. (If the screen does not work, hold the button on top of the module for 10 seconds, until the green light blinks 5 times.)
+1. Turn the dial on the side to open the menu (on battery: first briefly press the power button, see question 12), choose **Wifi opnieuw** and then **Ja, wifi vergeten**. (If the screen does not work, first hold the dial pressed for 10 seconds: after two beeps the module restarts and the screen is redrawn completely.)
 2. The module restarts and shows the QR code with **Scan met app**.
 3. Scan that QR code in the NeedForHeat app and follow the app.
 
@@ -91,6 +91,7 @@ Turn the dial on the side up or down: the menu opens. On battery, first briefly 
 - **Scherm verversen**: redraws the screen completely (question 6).
 - **Info**: a QR code to this manual.
 - **Wifi opnieuw**: the module forgets the Wi-Fi network and shows the QR code (question 3). You have to confirm this.
+- **Uitzetten**: the module switches itself off until you briefly press the power button (question 13). You have to confirm this.
 - **Herstarten**: the module restarts. You have to confirm this.
 - **terug**: back to the measurements. This also happens by itself, half a minute after you last used the dial.
 
@@ -109,7 +110,7 @@ Between two measurements the module sleeps or is switched off, to save power. Th
 
 In the menu, up and down choose and pressing the dial opens. The module stays awake while you use the dial. Half a minute after you last used it (2 minutes in the smartphones list) it returns to the measurements and goes back to sleep, or on battery switches off until the next measurement. The measurements carry on meanwhile; **Nu meten** in the menu measures at once.
 
-Do not hold the power button: after 10 seconds a long beep sounds and the module is switched off (question 13).
+The power button and the button on top only open the menu, also when you hold them. Switching off and connecting to Wi-Fi again are chosen in the menu (questions 13 and 3).
 
 If the module still does not respond, check whether the AAA batteries are empty (question 7). If the module is on mains power, unplug the USB cable for a moment and plug it back in. If that does not help, please contact us.
 
@@ -117,8 +118,11 @@ If the module still does not respond, check whether the AAA batteries are empty 
 
 Normally you do not need to: the module switches itself off between two measurements. If the researcher asks you to switch it off, for example at the end of the measurement period:
 
-1. Hold the **power button on the side** for 10 seconds, until a long beep.
-2. The screen shows a QR code with **Info? Scan!**: it leads to this manual. The module now measures and sends nothing, not even with the USB cable connected. The dial does nothing.
+1. Open the menu: turn the dial (on battery: first briefly press the **power button on the side**, see question 12).
+2. Choose **Uitzetten** and then **Ja, uitzetten**.
+3. You hear a long beep and the screen shows a QR code with **Info? Scan!**: it leads to this manual. The module now measures and sends nothing, not even with the USB cable connected, and it no longer switches itself on for the next measurement. The dial does nothing.
+
+Measurements from before switching off are kept and sent once the module is on again.
 
 To switch it on again: briefly press the power button. The module switches on, opens the menu and measures every 10 minutes again. There are no measurements for the time it was off.
 

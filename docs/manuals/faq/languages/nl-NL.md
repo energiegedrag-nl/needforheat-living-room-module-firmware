@@ -61,7 +61,7 @@ Dat komt door zonlicht of fel licht op het e-inkscherm. Draai aan het wieltje om
 
 ![het scherm bij een bijna lege batterij](../assets/screen-battery-low.jpg)
 
-Vervang de 3 AAA-batterijen in de BatteryBASE (de batterijhouder achter op de module); de module meet gewoon verder. Een eigen USB-C-kabel met adapter aansluiten kan ook. Gebruikt u de module aan het stopcontact, dan is de kabel of de adapter los. Bij *Batterij leeg* stopt de module tot er weer stroom is. Hoe vol de batterij is en hoe lang hij nog meegaat, ziet u in het menu onder **Batterij**. Wilt u een piep als de batterij bijna leeg is, zet dan in het menu **Batterijpiep** aan.
+Vervang de 3 AAA-batterijen in de BatteryBASE (de batterijhouder achter op de module); de module meet gewoon verder. Een eigen USB-C-kabel met adapter aansluiten kan ook. Gebruikt u de module aan het stopcontact, dan is de kabel of de adapter los. Bij *Batterij leeg* heeft de module zichzelf uitgezet, om de batterij te beschermen. Vervang dan de AAA-batterijen en druk kort op de aan/uit-knop, of sluit de USB-voeding aan. Hoe vol de batterij is en hoe lang hij nog meegaat, ziet u in het menu onder **Batterij**. Wilt u een piep als de batterij bijna leeg is, zet dan in het menu **Batterijpiep** aan.
 
 Staat er rechtsonder **AAA leeg**, zonder andere melding? Dan zijn de AAA-batterijen in de BatteryBASE op en laadt de BatteryBASE niet meer. De module werkt nog een paar dagen op zijn eigen batterij; een dag voor die leeg is, vraagt het scherm *vervang AAA*. Vervang de AAA-batterijen wanneer het u uitkomt in die dagen; de module merkt dat zelf. Oplaadbare batterijen kunt u gewoon weer opladen: de BatteryBASE stopt op tijd, zodat ze niet beschadigen.
 
@@ -86,7 +86,7 @@ Draai het wieltje aan de zijkant omhoog of omlaag: het menu gaat open. Op de bat
 - **Smartphones**: telefoons aanmelden of verwijderen (vraag 4).
 - **Status**: naam en versie van de module, het wifinetwerk, wanneer er voor het laatst is verstuurd, hoeveel metingen nog wachten, en de CO₂-kalibratie.
 - **Batterij**: spanning, lading, of de voeding is aangesloten en hoe lang de batterij nog meegaat. Met een BatteryBASE ook de spanning van de AAA-batterijen, hoeveel ze al hebben gegeven en of de BatteryBASE nu laadt.
-- **Batterijpiep**: zet een piep aan of uit voor als de batterij bijna leeg is. De module piept dan één keer drie keer kort, alleen tussen 8 en 21 uur. U moet dit bevestigen; bij aanzetten hoort u meteen hoe het klinkt.
+- **Batterijpiep**: zet een piep aan of uit voor als de batterij bijna leeg is. De module piept dan bij elke meting drie keer kort, alleen tussen 8 en 21 uur, tot de batterij weer opgeladen wordt of leeg is. U moet dit bevestigen; bij aanzetten hoort u meteen hoe het klinkt.
 - **Nu meten**: de module meet en verstuurt meteen, bijvoorbeeld na een wijziging van het wifinetwerk.
 - **Scherm verversen**: tekent het scherm volledig opnieuw (vraag 6).
 - **Info**: een QR-code naar deze handleiding.

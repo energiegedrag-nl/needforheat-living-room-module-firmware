@@ -61,7 +61,7 @@ That is caused by sunlight or bright light on the e-ink screen. Turn the dial to
 
 ![the screen when the battery is almost empty](../assets/screen-battery-low.jpg)
 
-Replace the 3 AAA batteries in the BatteryBASE (the battery holder on the back of the module); the module keeps measuring. Connecting a USB-C cable and adapter of your own also works. If you use the module on mains power, the cable or the adapter is loose. With *Batterij leeg* the module stops until it has power again. The menu item **Batterij** shows how full the battery is and how long it will last. If you want a beep when the battery is nearly empty, switch on **Batterijpiep** in the menu.
+Replace the 3 AAA batteries in the BatteryBASE (the battery holder on the back of the module); the module keeps measuring. Connecting a USB-C cable and adapter of your own also works. If you use the module on mains power, the cable or the adapter is loose. With *Batterij leeg* the module has switched itself off, to protect the battery. Then replace the AAA batteries and briefly press the power button, or connect USB power. The menu item **Batterij** shows how full the battery is and how long it will last. If you want a beep when the battery is nearly empty, switch on **Batterijpiep** in the menu.
 
 Does the bottom right say **AAA leeg** (AAA empty), without another message? Then the AAA batteries in the BatteryBASE are empty and the BatteryBASE no longer charges. The module runs a few more days on its own battery; a day before that is empty, the screen asks *vervang AAA* (replace AAA). Replace the AAA batteries when it suits you in those days; the module notices by itself. Rechargeable batteries can simply be recharged: the BatteryBASE stops in time, so they are not damaged.
 
@@ -86,7 +86,7 @@ Turn the dial on the side up or down: the menu opens. On battery, first briefly 
 - **Smartphones**: register or remove phones (question 4).
 - **Status**: name and version of the module, the Wi-Fi network, when data was last sent, how many measurements are waiting, and the CO₂ calibration.
 - **Batterij**: voltage, charge, whether power is connected and how long the battery will last. With a BatteryBASE also the voltage of the AAA batteries, how much they have given so far and whether the BatteryBASE is charging now.
-- **Batterijpiep**: switches a beep on or off for when the battery is nearly empty. The module then beeps three short times, once, only between 8:00 and 21:00. You have to confirm this; when you switch it on you hear at once what it sounds like.
+- **Batterijpiep**: switches a beep on or off for when the battery is nearly empty. The module then beeps three short times at every measurement, only between 8:00 and 21:00, until the battery is charged again or empty. You have to confirm this; when you switch it on you hear at once what it sounds like.
 - **Nu meten**: the module measures and sends at once, for example after a change of Wi-Fi network.
 - **Scherm verversen**: redraws the screen completely (question 6).
 - **Info**: a QR code to this manual.

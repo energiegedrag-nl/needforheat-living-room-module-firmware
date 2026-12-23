@@ -67,9 +67,9 @@ Staat er rechtsonder **AAA leeg**, zonder andere melding? Dan zijn de AAA-batter
 
 ## 8. Het scherm toont weer de QR-code met *Scan met app*
 
-De module is zijn koppeling kwijt, bijvoorbeeld na een wifi-reset (vraag 3) of omdat de onderzoeker hem heeft vrijgegeven. Staat er onderaan **Uit** en **Zet aan**, druk dan eerst kort op de aan/uit-knop. Scan de QR-code opnieuw in de app, of neem contact op als u dat niet verwachtte.
+De module is zijn koppeling kwijt, bijvoorbeeld na een wifi-reset (vraag 3) of omdat de onderzoeker hem heeft vrijgegeven. Staat er onderaan **Uit** en **Zet aan**, druk dan eerst kort op de aan/uit-knop; dan verschijnt de koppelcode. Scan die opnieuw in de app, of neem contact op als u dat niet verwachtte.
 
-Een QR-code met **Info? Scan!** is iets anders: dan is de module uitgezet (vraag 13).
+Een QR-code met **Info? Scan!** is geen koppelcode: dan staat de module uit (vraag 12).
 
 ## 9. Hoe kalibreer ik de CO₂-sensor?
 
@@ -105,8 +105,8 @@ Tussen twee metingen slaapt de module of staat hij uit, om stroom te sparen. Het
 
 - **Het scherm toont de metingen en de USB-kabel met adapter zit erin.** De module slaapt tussen twee metingen. Draai het wieltje omhoog of omlaag: hij wordt wakker en het menu gaat open.
 - **Het scherm toont de metingen, maar de USB-kabel zit er niet in** (of de adapter zit niet in het stopcontact). De module werkt op zijn batterij en staat tussen twee metingen uit; het wieltje kan hem dan niet aanzetten. Druk kort op de **aan/uit-knop aan de zijkant** (niet het wieltje): de module gaat aan en opent het menu.
-- **Het scherm toont een QR-code met *Info? Scan!*.** De module is uitgezet (vraag 13). Hij meet niet, ook niet aan de voeding, en het wieltje doet niets. Druk kort op de aan/uit-knop: de module gaat aan, opent het menu en meet weer elke 10 minuten.
-- **Het scherm toont een QR-code met onderaan *Uit* en *Zet aan*.** De module is nog niet gekoppeld en staat uit. Druk kort op de aan/uit-knop en koppel hem met de app (vraag 8).
+- **Het scherm toont *Info? Scan!*, zonder *Uit* en *Zet aan*.** De module is uitgezet (vraag 13). Hij meet niet, ook niet aan de voeding, en het wieltje doet niets. Druk kort op de aan/uit-knop: de module gaat aan, opent het menu en meet weer elke 10 minuten.
+- **Het scherm toont *Info? Scan!* met onderaan *Uit* en *Zet aan*.** De module is nog niet gekoppeld en staat uit. Druk kort op de aan/uit-knop en koppel hem met de app (vraag 8).
 
 In het menu kiest u met omhoog en omlaag en drukt u het wieltje in om iets te openen. Zolang u het wieltje gebruikt, blijft de module wakker. Een halve minuut nadat u het voor het laatst gebruikte (in de lijst met smartphones 2 minuten) gaat hij terug naar de metingen en weer slapen, of op de batterij uit tot de volgende meting. De metingen gaan intussen gewoon door; **Nu meten** in het menu meet meteen.
 

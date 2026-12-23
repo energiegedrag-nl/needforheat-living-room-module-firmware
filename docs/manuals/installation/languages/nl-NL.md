@@ -57,6 +57,7 @@ Scan in de NeedForHeat-app de QR-code op het scherm en volg de app.
 - **Op batterij** meet de module elke 10 minuten en is hij daartussen uit: het scherm blijft de laatste meting tonen. Om de 3 uur (om 0, 3, 6, … uur) verstuurt hij de metingen; in de app ziet u ze daarom per 3 uur verschijnen.
 - **Het menu** opent u door aan het wieltje te draaien. Op batterij staat de module meestal uit: druk dan eerst kort op de aan/uit-knop, dan gaat hij aan en opent het menu.
 - **Aan het stopcontact** werkt het hetzelfde, maar opent draaien aan het wieltje het menu altijd. Behalve als de module is uitgezet (met **Uitzetten** in het menu, het scherm toont **Info? Scan!**): druk dan kort op de aan/uit-knop.
+- **Hoe lang gaat hij mee?** Met een volle module en 3 volle oplaadbare AAA-batterijen ongeveer 2 weken; daarna met elke volle set ongeveer 9 dagen.
 - **Batterijen leeg?** Het scherm vraagt er op tijd om. Vervang dan de 3 AAA-batterijen in de batterijhouder; de module meet gewoon verder.
 
 Lukt het niet? Zie de [veelgestelde vragen](../../../faq/).

@@ -63,7 +63,16 @@ That is caused by sunlight or bright light on the e-ink screen. Turn the dial to
 
 Replace the 3 AAA batteries in the BatteryBASE (the battery holder on the back of the module); the module keeps measuring. Connecting a USB-C cable and adapter of your own also works. If you use the module on mains power, the cable or the adapter is loose. With *Batterij leeg* the module has switched itself off, to protect the battery. Then replace the AAA batteries and briefly press the power button, or connect USB power. The menu item **Batterij** shows how full the battery is and how long it will last. If you want a beep when the battery is nearly empty, switch on **Batterijpiep** in the menu.
 
-Does the bottom right say **AAA leeg** (AAA empty), without another message? Then the AAA batteries in the BatteryBASE are empty and the BatteryBASE no longer charges. The module runs a few more days on its own battery; a day before that is empty, the screen asks *vervang AAA* (replace AAA). Replace the AAA batteries when it suits you in those days; the module notices by itself. Rechargeable batteries can simply be recharged: the BatteryBASE stops in time, so they are not damaged.
+Does the bottom right say **AAA leeg** (AAA empty), without another message? Then the AAA batteries in the BatteryBASE are empty and the BatteryBASE no longer charges. The module runs about 5 more days on its own battery; a day before that is empty, the screen asks *vervang AAA* (replace AAA). Replace the AAA batteries when it suits you in those days; the module notices by itself. Rechargeable batteries can simply be recharged: the BatteryBASE stops in time, so they are not damaged.
+
+How long does the module last without mains power? These are indications, measured in a living room with 3 rechargeable AAA batteries (IKEA LADDA) and rounded down:
+
+- Fully charged module with 3 full rechargeable AAA batteries: about 2 weeks;
+- Each following full set: about 9 days;
+- After **AAA leeg** appears on the screen: about 5 more days;
+- Fully charged module without AAA batteries: about 6 days.
+
+Older batteries or poor Wi-Fi reception can make that shorter. For ordinary (alkaline) batteries it has not been measured yet.
 
 ## 8. The screen shows the QR code with *Scan met app* again
 

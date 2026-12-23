@@ -57,6 +57,7 @@ In the NeedForHeat app, scan the QR code on the screen and follow the app.
 - **On battery** the module measures every 10 minutes and is off in between: the screen keeps showing the latest measurement. Every 3 hours (at 0, 3, 6, … o'clock) it sends the measurements, so in the app they appear per 3 hours.
 - **The menu** opens when you turn the dial. On battery the module is usually off: then first briefly press the power button; it switches on and opens the menu.
 - **On mains power** it works the same, but turning the dial always opens the menu. Except when the module has been switched off (with **Uitzetten** in the menu, the screen shows **Info? Scan!**): then briefly press the power button.
+- **How long does it last?** With a fully charged module and 3 full rechargeable AAA batteries about 2 weeks; after that about 9 days on each full set.
 - **Batteries empty?** The screen asks in time. Then replace the 3 AAA batteries in the battery holder; the module keeps measuring.
 
 Does it not work? See the [frequently asked questions](../../../faq/).

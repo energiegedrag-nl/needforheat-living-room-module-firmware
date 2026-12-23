@@ -63,13 +63,13 @@ Dat komt door zonlicht of fel licht op het e-inkscherm. Draai aan het wieltje om
 
 Vervang de 3 AAA-batterijen in de BatteryBASE (de batterijhouder achter op de module); de module meet gewoon verder. Een eigen USB-C-kabel met adapter aansluiten kan ook. Gebruikt u de module aan het stopcontact, dan is de kabel of de adapter los. Bij *Batterij leeg* heeft de module zichzelf uitgezet, om de batterij te beschermen. Vervang dan de AAA-batterijen en druk kort op de aan/uit-knop, of sluit de USB-voeding aan. Hoe vol de batterij is en hoe lang hij nog meegaat, ziet u in het menu onder **Batterij**. Wilt u een piep als de batterij bijna leeg is, zet dan in het menu **Batterijpiep** aan.
 
-Staat er rechtsonder **AAA leeg**, zonder andere melding? Dan zijn de AAA-batterijen in de BatteryBASE op en laadt de BatteryBASE niet meer. De module werkt nog ongeveer 5 dagen op zijn eigen batterij; een dag voor die leeg is, vraagt het scherm *vervang AAA*. Vervang de AAA-batterijen wanneer het u uitkomt in die dagen; de module merkt dat zelf. Oplaadbare batterijen kunt u gewoon weer opladen: de BatteryBASE stopt op tijd, zodat ze niet beschadigen.
+Staat er rechtsonder **AAA leeg**, zonder andere melding? Dan zijn de AAA-batterijen in de BatteryBASE op en laadt de BatteryBASE niet meer. De module werkt nog 4 tot 5 dagen op zijn eigen batterij; een dag voor die leeg is, vraagt het scherm *vervang AAA*. Vervang de AAA-batterijen wanneer het u uitkomt in die dagen; de module merkt dat zelf. Oplaadbare batterijen kunt u gewoon weer opladen: de BatteryBASE stopt op tijd, zodat ze niet beschadigen.
 
 Hoe lang gaat de module mee zonder stopcontact? Dit zijn richttijden, gemeten in een woonkamer met 3 oplaadbare AAA-batterijen (IKEA LADDA) en naar beneden afgerond:
 
 - Volle module met 3 volle oplaadbare AAA-batterijen: ongeveer 2 weken;
 - Elke volgende volle set: ongeveer 9 dagen;
-- Nadat **AAA leeg** op het scherm komt: nog ongeveer 5 dagen;
+- Nadat **AAA leeg** op het scherm komt: nog 4 tot 5 dagen;
 - Volle module zonder AAA-batterijen: ongeveer 6 dagen.
 
 Oudere batterijen of slecht wifi-bereik kunnen dat korter maken. Voor gewone (alkaline) batterijen is het nog niet gemeten.

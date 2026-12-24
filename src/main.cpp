@@ -1,3 +1,4 @@
+#include <ota_firmware_updater.hpp>
 #include <generic_esp_32.hpp>
 #include <generic_tasks.hpp>
 #include <scheduler.hpp>
@@ -148,6 +149,8 @@ extern "C" void app_main(void)
 																					: "Kalibratie: niet gedaan";
 							  });
 #endif
+	// Updates over Wi-Fi, only with power from outside: this file is attached to every release (release.yml).
+	OTAFirmwareUpdater::SetLocation("energiegedrag-nl", "needforheat-living-room-module-firmware", "firmware_M5STACK_COREINK.bin");
 	GenericESP32Firmware::Initialize(DEVICE_TYPE_NAME);
 
 	// Start the scheduler.

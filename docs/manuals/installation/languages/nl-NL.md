@@ -34,11 +34,16 @@ Zet de module in de woonkamer, het liefst in de buurt van de thermostaat:
 
 ## 3. Zet de module aan
 
-De module wordt uitgeschakeld geleverd. Het scherm toont dan al **Woonkamer** en een QR-code, met onderaan **Uit** en **Zet aan**: een e-inkscherm houdt het beeld vast zonder stroom.
+De module wordt uitgeschakeld geleverd. Het scherm toont dan **Woonkamer** en **Info? Scan!**, met onderaan **Uit** en **Zet aan**: een e-inkscherm houdt het beeld vast zonder stroom. Die QR-code scant u met de camera van uw telefoon; hij leidt naar deze handleiding en de app.
 
 ![uitgeschakelde woonkamermodule, nog niet gekoppeld](../assets/device-off.jpg)
 
-Druk kort op de **aan-knop aan de zijkant** (niet op het wieltje). Het scherm ververst: onderaan staat nu **Scan met app** en **Aan**.
+Druk kort op de **aan-knop aan de zijkant** (niet op het wieltje). Het scherm ververst en toont een andere QR-code, de koppelcode, met onderaan **Scan met app** en **Aan**.
+
+Zo ziet u op het scherm of de module uit of aan staat:
+
+- **Uit** en **Zet aan**: de module is uit en doet niets. De QR-code (**Info? Scan!**) is voor de camera van uw telefoon.
+- **Scan met app** en **Aan**: de module is aan en wacht op de app. De QR-code is nu de koppelcode; die werkt alleen in de NeedForHeat-app.
 
 Koppel binnen 15 minuten (stap 4). Lukt dat niet, dan schakelt de module zichzelf weer uit en staat er **Uit** onderaan; druk dan opnieuw op de aan-knop.
 
@@ -46,7 +51,7 @@ Wilt u de module liever aan het stopcontact laten werken? Dat kan met een eigen 
 
 ## 4. Koppel de module met de app
 
-Scan in de NeedForHeat-app de QR-code op het scherm en volg de app.
+Scan de koppelcode op het scherm **in de NeedForHeat-app** (niet met de camera van uw telefoon) en volg de app.
 
 - Zodra de app verbonden is, hoort u een piep. Het scherm toont dan **Koppelen** met dezelfde stappen als de app: Bluetooth, Server, Wifi en Eerste meting.
 - Kies een wifinetwerk op **2,4 GHz**. De meeste routers bieden dat naast 5 GHz. Netwerken met alleen WPA3 werken niet; WPA2/WPA3 gemengd wel.

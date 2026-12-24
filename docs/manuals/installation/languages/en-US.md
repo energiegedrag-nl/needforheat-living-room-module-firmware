@@ -34,11 +34,16 @@ Put the module in the living room, preferably near the thermostat:
 
 ## 3. Switch the module on
 
-The module is delivered switched off. The screen already shows **Woonkamer** and a QR code, with **Uit** (off) and **Zet aan** (switch on) at the bottom: an e-ink screen keeps its image without power.
+The module is delivered switched off. The screen shows **Woonkamer** and **Info? Scan!**, with **Uit** (off) and **Zet aan** (switch on) at the bottom: an e-ink screen keeps its image without power. Scan that QR code with your phone's camera; it leads to this manual and the app.
 
 ![living room module switched off, not paired yet](../assets/device-off.jpg)
 
-Briefly press the **power button on the side** (not the dial). The screen refreshes: the bottom now shows **Scan met app** and **Aan** (on).
+Briefly press the **power button on the side** (not the dial). The screen refreshes and shows another QR code, the pairing code, with **Scan met app** and **Aan** (on) at the bottom.
+
+This is how the screen shows whether the module is off or on:
+
+- **Uit** (off) and **Zet aan** (switch on): the module is off and does nothing. The QR code (**Info? Scan!**) is for your phone's camera.
+- **Scan met app** (scan with the app) and **Aan** (on): the module is on and waits for the app. The QR code is now the pairing code; it only works in the NeedForHeat app.
 
 Pair within 15 minutes (step 4). Otherwise the module switches itself off again and shows **Uit**; then press the power button again.
 
@@ -46,7 +51,7 @@ Prefer to run the module on mains power? You can, with a USB-C cable and USB ada
 
 ## 4. Pair the module with the app
 
-In the NeedForHeat app, scan the QR code on the screen and follow the app.
+Scan the pairing code on the screen **in the NeedForHeat app** (not with your phone's camera) and follow the app.
 
 - As soon as the app is connected, you hear a beep. The screen then shows **Koppelen** with the same steps as the app: Bluetooth, Server, Wi-Fi and First measurement.
 - Choose a **2.4 GHz** Wi-Fi network. Most routers offer it next to 5 GHz. WPA3-only networks do not work; mixed WPA2/WPA3 does.

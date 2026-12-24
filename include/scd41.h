@@ -8,6 +8,8 @@
 #ifndef _NFH_SCD41_H
 #define _NFH_SCD41_H
 
+#include <stdbool.h>
+
 #ifdef __cplusplus
 extern "C"
 {
@@ -73,6 +75,9 @@ esp_err_t co2_start_periodic(uint8_t address);
 
 /** Stop periodic measurement; waits the 500 ms the sensor needs. */
 esp_err_t co2_stop_periodic(uint8_t address);
+
+/** Is there a sensor? Tries a few times: a sensor that is busy does not answer. A module may be used without one. */
+bool co2_sensor_present(uint8_t address);
 
 /** Read the latest measurement (CO2, T, RH raw) without starting one (periodic mode). */
 esp_err_t co2_read_measurement(uint8_t address, uint16_t *buffer);

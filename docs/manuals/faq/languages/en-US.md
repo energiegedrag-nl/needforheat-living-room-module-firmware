@@ -67,9 +67,9 @@ Does the bottom right say **AAA leeg** (AAA empty), without another message? The
 
 ## 8. The screen shows the QR code with *Scan met app* again
 
-The module has lost its pairing, for example after a Wi-Fi reset (question 3) or because the researcher released it. If **Uit** and **Zet aan** are shown at the bottom, first briefly press the power button. Scan the QR code again in the app, or contact us if you did not expect this.
+The module has lost its pairing, for example after a Wi-Fi reset (question 3) or because the researcher released it. If **Uit** and **Zet aan** are shown at the bottom, first briefly press the power button; the pairing code then appears. Scan it again in the app, or contact us if you did not expect this.
 
-A QR code with **Info? Scan!** is something else: then the module has been switched off (question 13).
+A QR code with **Info? Scan!** is not a pairing code: then the module is off (question 12).
 
 ## 9. How do I calibrate the CO₂ sensor?
 
@@ -105,8 +105,8 @@ Between two measurements the module sleeps or is switched off, to save power. Th
 
 - **The screen shows the measurements and the USB cable with adapter is connected.** The module sleeps between two measurements. Turn the dial up or down: it wakes up and the menu opens.
 - **The screen shows the measurements, but the USB cable is not connected** (or the adapter is not in the socket). The module runs on its battery and is off between two measurements; the dial cannot switch it on. Briefly press the **power button on the side** (not the dial): the module switches on and opens the menu.
-- **The screen shows a QR code with *Info? Scan!*.** The module has been switched off (question 13). It does not measure, not even on mains power, and the dial does nothing. Briefly press the power button: the module switches on, opens the menu and measures every 10 minutes again.
-- **The screen shows a QR code with *Uit* and *Zet aan* at the bottom.** The module has not been paired yet and is off. Briefly press the power button and pair it with the app (question 8).
+- **The screen shows *Info? Scan!*, without *Uit* and *Zet aan*.** The module has been switched off (question 13). It does not measure, not even on mains power, and the dial does nothing. Briefly press the power button: the module switches on, opens the menu and measures every 10 minutes again.
+- **The screen shows *Info? Scan!* with *Uit* and *Zet aan* at the bottom.** The module has not been paired yet and is off. Briefly press the power button and pair it with the app (question 8).
 
 In the menu, up and down choose and pressing the dial opens. The module stays awake while you use the dial. Half a minute after you last used it (2 minutes in the smartphones list) it returns to the measurements and goes back to sleep, or on battery switches off until the next measurement. The measurements carry on meanwhile; **Nu meten** in the menu measures at once.
 

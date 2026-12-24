@@ -40,6 +40,16 @@ namespace
 		status.tiles = {{"icon:temperature", Decimal(temperature, 1) + "°C"}, {"icon:humidity", Decimal(humidityFraction * 100.0f, 0) + "%"}};
 		GenericESP32Firmware::DisplayStatus(status);
 	}
+
+	/** Overview of a module without a CO2 sensor: it still measures presence and its battery (the generic firmware adds
+	 *  the persons tile). Without an overview the screen stayed at "Opgestart". */
+	void ShowNoSensor()
+	{
+		Screen::Status status;
+		status.bigLabel = "CO₂";
+		status.bigValue = "geen sensor";
+		GenericESP32Firmware::DisplayStatus(status);
+	}
 } // namespace
 #endif // M5STACK_COREINK
 
@@ -54,6 +64,23 @@ void SCD41Task(void *taskInfo)
 	Measurements::Measurement::AddFormatter("temp_in__degC", "%.1f");
 	Measurements::Measurement::AddFormatter("rel_humidity__0", "%.3f");
 
+	const bool present = co2_sensor_present(SCD41_ADDR);
+	{
+		// For the status page of the menu, which can open before a measurement. Written only when it changes.
+		std::string stored;
+		const std::string value = present ? "1" : "0";
+		if (NVS::Get("lrm", "co2sensor", stored) != ESP_OK || stored != value)
+			NVS::Set("lrm", "co2sensor", value);
+	}
+	if (!present)
+	{
+		ESP_LOGW(taskName, "No CO2 sensor found: no CO2, temperature and humidity in this round.");
+#ifdef M5STACK_COREINK
+		ShowNoSensor();
+#endif // M5STACK_COREINK
+		return;
+	}
+
 	co2_init(SCD41_ADDR);
 
 	// Do three measurements. We do not save the first two.
@@ -64,7 +91,7 @@ void SCD41Task(void *taskInfo)
 		err = co2_read(SCD41_ADDR, scd41Data);
 		if (err != ESP_OK)
 		{
-			ESP_LOGW(taskName, "CRC was incorrect or no sensor wat attached.");
+			ESP_LOGW(taskName, "The CO2 sensor gave no valid measurement (%s).", esp_err_to_name(err));
 			return;
 		}
 	}

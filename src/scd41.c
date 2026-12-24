@@ -43,6 +43,18 @@ void co2_init(uint8_t address)
 	co2_set_temperature_offset(address, SCD41_TEMPERATURE_OFFSET_C);
 }
 
+bool co2_sensor_present(uint8_t address)
+{
+	for (int attempt = 0; attempt < 3; attempt++)
+	{
+		if (attempt > 0)
+			vTaskDelay(pdMS_TO_TICKS(500));
+		if (nfh_i2c_write_port_1(address, NULL, 0, I2C_SEND_STOP) == ESP_OK) // no data: only asks for an answer
+			return true;
+	}
+	return false;
+}
+
 void co2_set_temperature_offset(uint8_t address, float celsius)
 {
 	uint16_t word = (uint16_t)(celsius * 65536.0f / 175.0f + 0.5f);
@@ -161,8 +173,10 @@ esp_err_t co2_read_measurement(uint8_t address, uint16_t *buffer)
 	uint8_t read_measurement_cmd[2] = {SCD41_CMD_READMEASURE};
 	nfh_i2c_write_port_1(address, read_measurement_cmd, sizeof read_measurement_cmd, I2C_SEND_NO_STOP);
 	vTaskDelay(SCD41_WAIT_MS / portTICK_PERIOD_MS);
-	uint8_t read_buffer[9]; // Read 3 words (16 bits) and 3 CRCs (8 bits)
-	nfh_i2c_read_port_1(address, read_buffer, sizeof read_buffer);
+	uint8_t read_buffer[9] = {0}; // Read 3 words (16 bits) and 3 CRCs (8 bits)
+	esp_err_t err = nfh_i2c_read_port_1(address, read_buffer, sizeof read_buffer);
+	if (err != ESP_OK)
+		return err;
 
 	// Perform CRC for each measurement:
 	uint8_t crc1, crc2, crc3;

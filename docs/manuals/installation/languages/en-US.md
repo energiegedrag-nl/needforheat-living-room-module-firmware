@@ -1,8 +1,8 @@
-# Living room module
+# Climate module
 
-![living room module with sensor and battery holder](../assets/device-installed.jpg)
+![climate module with sensor and battery holder](../assets/device-installed.jpg)
 
-Every 10 minutes the living room module measures the CO₂ concentration, temperature and humidity in your living room, and how many registered smartphones are at home. The screen always shows the latest measurement.
+Every 10 minutes the climate module measures the CO₂ concentration, temperature and humidity in the room it is in, and how many registered smartphones are at home. The screen always shows the latest measurement.
 
 # What is in the box?
 
@@ -24,7 +24,7 @@ Keep the air holes of the sensor free. The batteries are already in the battery 
 
 ## 2. Choose a place
 
-Put the module in the living room, preferably near the thermostat:
+Put the module in the living room, preferably near the thermostat. If you received more than one, put each module in a room of its own; in the app you choose the room of each module.
 
 - out of the sun and bright light\*, out of draughts and not above or next to a radiator;
 - within reach of your Wi-Fi;
@@ -34,9 +34,9 @@ Put the module in the living room, preferably near the thermostat:
 
 ## 3. Switch the module on
 
-The module is delivered switched off. The screen shows **Woonkamer** and **Info? Scan!**, with **Uit** (off) and **Zet aan** (switch on) at the bottom: an e-ink screen keeps its image without power. Scan that QR code with your phone's camera; it leads to this manual and the app.
+The module is delivered switched off. The screen shows **Klimaat** (climate) and **Info? Scan!**, with **Uit** (off) and **Zet aan** (switch on) at the bottom: an e-ink screen keeps its image without power. Scan that QR code with your phone's camera; it leads to this manual and the app.
 
-![living room module switched off, not paired yet](../assets/device-off.jpg)
+![climate module switched off, not paired yet](../assets/device-off.jpg)
 
 Briefly press the **power button on the side** (not the dial). The screen refreshes and shows another QR code, the pairing code, with **Scan met app** and **Aan** (on) at the bottom.
 

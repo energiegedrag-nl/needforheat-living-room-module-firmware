@@ -1,6 +1,6 @@
-# Woonkamermodule - veelgestelde vragen
+# Klimaatmodule - veelgestelde vragen
 
-## 1. Wat meet de woonkamermodule?
+## 1. Wat meet de klimaatmodule?
 
 Elke 10 minuten:
 
@@ -40,10 +40,12 @@ De module telt aanwezigen door te kijken welke aangemelde smartphones in de buur
 
 1. Draai aan het zwarte wieltje aan de zijkant om het menu te openen (op de batterij: druk eerst kort op de aan/uit-knop, zie vraag 12), kies **Smartphones** en druk het wieltje in. U ziet **SMARTPHONES:**.
 2. Kies **+ toevoegen** en druk het wieltje in.
-3. Ga op de smartphone naar **Instellingen > Bluetooth**, zet Bluetooth aan en tik op **NeedForHeat_OK** zodra die in de lijst staat.
+3. Ga op de smartphone naar **Instellingen > Bluetooth**, zet Bluetooth aan en tik op de naam die op het scherm van de module staat, bijvoorbeeld **NFH Slaapkamer**, zodra die in de lijst verschijnt. (Is er in de app nog geen kamer gekozen, dan is de naam **NeedForHeat_OK**.)
 4. Een piep bevestigt de koppeling; de naam van de smartphone komt in de lijst op het scherm.
 
-Lukt het niet meteen, probeer het dan nog een keer.
+Lukt het niet meteen, probeer het dan nog een keer. Was de smartphone al eens met deze module gekoppeld, laat de smartphone die naam dan eerst vergeten bij de Bluetooth-instellingen.
+
+**Hebt u meer modules?** Meld elke smartphone dan maar op één module aan. De modules geven de lijst aan elkaar door, ook als u een smartphone verwijdert. Aan de USB-voeding duurt dat meestal hooguit 20 minuten, op batterijen tot een halve dag. Staat een smartphone er na een dag nog niet bij, meld hem dan ook op die module aan. De lijst blijft in de modules bij u thuis en wordt nooit naar de server gestuurd.
 
 Een smartphone verwijderen: blader met het wieltje naar de naam, druk in en bevestig. Met **terug** gaat u terug naar het menu; na 2 minuten zonder wieltje gaat de module vanzelf terug naar de metingen.
 

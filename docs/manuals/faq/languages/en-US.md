@@ -1,6 +1,6 @@
-# Living room module - frequently asked questions
+# Climate module - frequently asked questions
 
-## 1. What does the living room module measure?
+## 1. What does the climate module measure?
 
 Every 10 minutes:
 
@@ -40,10 +40,12 @@ The module counts people by checking which registered smartphones are nearby. At
 
 1. Turn the black dial on the side to open the menu (on battery: first briefly press the power button, see question 12), choose **Smartphones** and press the dial. You see **SMARTPHONES:**.
 2. Choose **+ toevoegen** and press the dial.
-3. On the smartphone, go to **Settings > Bluetooth**, switch Bluetooth on and tap **NeedForHeat_OK** as soon as it appears.
+3. On the smartphone, go to **Settings > Bluetooth**, switch Bluetooth on and tap the name that is on the screen of the module, for example **NFH Slaapkamer** (bedroom), as soon as it appears. (If no room was chosen in the app yet, the name is **NeedForHeat_OK**.)
 4. A beep confirms the pairing; the smartphone's name appears in the list on the screen.
 
-If it does not work at once, try again.
+If it does not work at once, try again. Was the smartphone paired with this module before? Then first let the smartphone forget that name in its Bluetooth settings.
+
+**Do you have more modules?** Register each smartphone on one module only. The modules pass the list on to each other, also when you remove a smartphone. On USB power this usually takes at most 20 minutes, on batteries up to half a day. If a smartphone is still missing after a day, register it on that module too. The list stays in the modules in your home and is never sent to the server.
 
 To remove a smartphone: scroll to its name with the dial, press and confirm. **terug** goes back to the menu; after 2 minutes without using the dial the module returns to the measurements by itself.
 

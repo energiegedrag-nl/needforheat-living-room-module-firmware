@@ -58,6 +58,13 @@ namespace
 			return;
 		}
 
+		if (!co2_sensor_present(SCD41_ADDR))
+		{
+			Buzzer::Buzz(1000, 3);
+			Show(title, {"Geen CO₂-sensor gevonden.", "Er is niets aangepast."}, "", 20);
+			return;
+		}
+
 		co2_init(SCD41_ADDR); // also keeps the automatic self-calibration (ASC) off
 		co2_start_periodic(SCD41_ADDR);
 		Buzzer::Buzz(200);
@@ -134,7 +141,9 @@ extern "C" void app_main(void)
 	// Status page of the dial menu: the correction of the CO2 calibration (or that it was not done).
 	DeviceMenu::AddStatusLine([]() -> std::string
 							  {
-								  std::string done;
+								  std::string done, sensor;
+								  if (NVS::Get(CAL_NVS, "co2sensor", sensor) == ESP_OK && sensor == "0")
+									  return "CO₂-sensor: geen";
 								  return NVS::Get(CAL_NVS, CAL_KEY, done) == ESP_OK ? "Kalibratie: " + done + " ppm"
 																					: "Kalibratie: niet gedaan";
 							  });

@@ -42,15 +42,3 @@ jobs:
         env:
           PLATFORMIO_ENV: ${{ matrix.platformio_env }}
         run: pio run -e $PLATFORMIO_ENV
-
-      # Test branch only: the files to flash, without a release.
-      - name: Keep the binaries
-        if: matrix.platformio_env == 'M5STACK_COREINK'
-        uses: actions/upload-artifact@v4
-        with:
-          name: living-room-calm-screen
-          path: |
-            .pio/build/M5STACK_COREINK/bootloader.bin
-            .pio/build/M5STACK_COREINK/partitions.bin
-            .pio/build/M5STACK_COREINK/ota_data_initial.bin
-            .pio/build/M5STACK_COREINK/firmware.bin

@@ -9,6 +9,8 @@
     { "match": "battery_soc__0", "level": "diagnostic", "names": { "nl-NL": "Batterijlading", "en-US": "Battery charge" } },
     { "match": "battery_remaining__h", "level": "diagnostic", "names": { "nl-NL": "Batterij, resterende tijd", "en-US": "Battery, time remaining" } },
     { "match": "bbase_.*", "level": "diagnostic" },
+    { "match": "temp_in_raw__degC", "level": "diagnostic", "names": { "nl-NL": "Temperatuur, ongecorrigeerd", "en-US": "Temperature, uncorrected" } },
+    { "match": "temp_in_correction__degC", "level": "diagnostic", "names": { "nl-NL": "Temperatuurcorrectie (al verwerkt)", "en-US": "Temperature correction (already applied)" } },
     { "match": "co2_cal_correction__ppm", "level": "diagnostic", "names": { "nl-NL": "CO₂-kalibratiecorrectie", "en-US": "CO₂ calibration correction" } },
     { "match": "onboarded__p", "level": "diagnostic", "names": { "nl-NL": "Aantal aangemelde smartphones", "en-US": "Registered smartphones" } }
   ],

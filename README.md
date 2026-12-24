@@ -32,7 +32,9 @@ For the Brains4Buildings project, we developed an integrated solution that was u
 |--------|--------------------|------|--------|-------------------|----------------------------------------|
 | [SCD41](https://sensirion.com/products/catalog/SCD41/)  | `co2__ppm` | ppm  | %u     | 0:10:00           | CO₂ concentration                      |
 | [SCD41](https://sensirion.com/products/catalog/SCD41/)  | `rel_humidity__0` | RH  | %.3f   | 0:10:00           | Relative humidity (1.00 = 100%)                      |
-| [SCD41](https://sensirion.com/products/catalog/SCD41/)  | `temp_in__degC`         | °C   | %.1f   | 0:10:00           | Air temperature                        |
+| [SCD41](https://sensirion.com/products/catalog/SCD41/)  | `temp_in__degC`         | °C   | %.1f   | 0:10:00           | Air temperature, corrected: `temp_in_raw__degC` + `temp_in_correction__degC` |
+| [SCD41](https://sensirion.com/products/catalog/SCD41/)  | `temp_in_raw__degC`         | °C   | %.1f   | 0:10:00           | Temperature as measured by the sensor, without correction for the heat of the module |
+| (firmware)  | `temp_in_correction__degC`         | °C   | %.2f   | daily, and when it changes           | Correction that is already in `temp_in__degC` (and in the relative humidity) |
 | Bluetooth  | `occupancy__p`         | [-]   | %u   | 0:10:00           | number of smartphones responding to Bluetooth name request                        |
 
 In the NeedForHeat app, CO₂, temperature, humidity and occupancy are the main charts; battery, BatteryBASE and calibration are diagnostics. This is set in [docs/manuals/charts.json](docs/manuals/charts.json), served by the manual server with the manuals (format: [needforheat-manual-server](https://github.com/energiegedrag-nl/needforheat-manual-server/blob/main/docs/device-repo-manuals.md)).

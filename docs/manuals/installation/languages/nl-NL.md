@@ -1,8 +1,8 @@
-# Woonkamermodule
+# Klimaatmodule
 
-![woonkamermodule met sensor en batterijhouder](../assets/device-installed.jpg)
+![klimaatmodule met sensor en batterijhouder](../assets/device-installed.jpg)
 
-De woonkamermodule meet elke 10 minuten de CO₂-concentratie, de temperatuur en de luchtvochtigheid in uw woonkamer, en hoeveel aangemelde smartphones thuis zijn. Het scherm toont steeds de laatste meting.
+De klimaatmodule meet elke 10 minuten de CO₂-concentratie, de temperatuur en de luchtvochtigheid in de kamer waar hij staat, en hoeveel aangemelde smartphones thuis zijn. Het scherm toont steeds de laatste meting.
 
 # Wat zit er in de doos?
 
@@ -24,7 +24,7 @@ Houd de luchtgaatjes van de sensor vrij. De batterijen zitten al in de batterijh
 
 ## 2. Kies een plek
 
-Zet de module in de woonkamer, het liefst in de buurt van de thermostaat:
+Zet de module in de woonkamer, het liefst in de buurt van de thermostaat. Hebt u er meer dan één gekregen, zet dan elke module in een eigen kamer; in de app kiest u per module in welke kamer hij staat.
 
 - niet in de zon of in fel licht\*, niet in de tocht en niet boven of naast een radiator;
 - binnen bereik van uw wifi;
@@ -34,9 +34,9 @@ Zet de module in de woonkamer, het liefst in de buurt van de thermostaat:
 
 ## 3. Zet de module aan
 
-De module wordt uitgeschakeld geleverd. Het scherm toont dan **Woonkamer** en **Info? Scan!**, met onderaan **Uit** en **Zet aan**: een e-inkscherm houdt het beeld vast zonder stroom. Die QR-code scant u met de camera van uw telefoon; hij leidt naar deze handleiding en de app.
+De module wordt uitgeschakeld geleverd. Het scherm toont dan **Klimaat** en **Info? Scan!**, met onderaan **Uit** en **Zet aan**: een e-inkscherm houdt het beeld vast zonder stroom. Die QR-code scant u met de camera van uw telefoon; hij leidt naar deze handleiding en de app.
 
-![uitgeschakelde woonkamermodule, nog niet gekoppeld](../assets/device-off.jpg)
+![uitgeschakelde klimaatmodule, nog niet gekoppeld](../assets/device-off.jpg)
 
 Druk kort op de **aan-knop aan de zijkant** (niet op het wieltje). Het scherm ververst en toont een andere QR-code, de koppelcode, met onderaan **Scan met app** en **Aan**.
 

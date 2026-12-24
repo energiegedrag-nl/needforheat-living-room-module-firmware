@@ -49,6 +49,8 @@ namespace
 		Screen::Status status;
 		status.bigLabel = "CO₂";
 		status.bigValue = "geen sensor";
+		// That one sensor measures these too.
+		status.tiles = {{"icon:temperature", "-"}, {"icon:humidity", "-"}};
 		GenericESP32Firmware::DisplayStatus(status);
 	}
 } // namespace

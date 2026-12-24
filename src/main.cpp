@@ -135,7 +135,7 @@ extern "C" void app_main(void)
 
 	// Initialize generic firmware.
 	// Short name for people on the provisioning screen (a box can hold several CoreInks).
-	GenericESP32Firmware::SetShortName("Woonkamer"); // as in needforheat-manuals short_names.json
+	GenericESP32Firmware::SetShortName("Klimaat"); // as in needforheat-manuals short_names.json
 #ifdef M5STACK_COREINK
 	GenericESP32Firmware::SetPreProvisioningAction("CO₂ kalibreren", "Ligt de module buiten, in de open lucht?", CalibrateOutdoors);
 	// Status page of the dial menu: the correction of the CO2 calibration (or that it was not done).

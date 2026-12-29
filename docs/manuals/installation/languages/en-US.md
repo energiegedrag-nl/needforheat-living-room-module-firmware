@@ -54,7 +54,7 @@ Prefer to run the module on mains power? You can, with a USB-C cable and USB ada
 Scan the pairing code on the screen **in the NeedForHeat app** (not with your phone's camera) and follow the app.
 
 - As soon as the app is connected, you hear a beep. The screen then shows **Koppelen** with the same steps as the app: Bluetooth, Server, Wi-Fi and First measurement.
-- Choose a **2.4 GHz** Wi-Fi network. Most routers offer it next to 5 GHz. WPA3-only networks do not work; mixed WPA2/WPA3 does.
+- Choose a **2.4 GHz** Wi-Fi network. Most routers offer it next to 5 GHz. WPA2, WPA3 and mixed WPA2/WPA3 all work.
 - Keep the app open until it reports that the first measurement has arrived. The screen then shows the measurements.
 
 ## 5. Afterwards

@@ -51,3 +51,6 @@ CONFIG_ESP_PROTOCOMM_SUPPORT_SECURITY_VERSION_1=y
 # HTTPS: trust the ESP-IDF certificate bundle, the common set (the full one costs more of the 92 % full app partition).
 CONFIG_MBEDTLS_CERTIFICATE_BUNDLE=y
 CONFIG_MBEDTLS_CERTIFICATE_BUNDLE_DEFAULT_CMN=y
+
+# Packets carry "do not fragment" (generic firmware); smaller than the default 1440 so that they fit on mobile networks.
+CONFIG_LWIP_TCP_MSS=1360
